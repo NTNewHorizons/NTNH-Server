@@ -430,7 +430,7 @@ hash = "2e4acdc4a2d2d9d34ad4f2c832f94150f98dc0c3ff8df07c96cc8457b918a1cb"
 
 [[files]]
 file = "config/Betterloadingscreen/betterloadingscreen.cfg"
-hash = "4ca5744f0b0322c0c56557de0689456307b4fe0f0e94a96c1fc648c09e0347f1"
+hash = "9c0cb9c6a71541205c244a2460965ca9375309556f905fd2b28a9a4276b764a4"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/af_ZA.txt"
@@ -594,7 +594,7 @@ hash = "4ad83caa3943c216fdf0184fc70716b53287ba94625484039e463163ca982ede"
 
 [[files]]
 file = "config/CustomMainMenu/mainmenu.json"
-hash = "d9a9eb1436917942ba278292132fc95ec13d9098b61599ab2b5b7783ef52e906"
+hash = "ec2135e662fcc368c340e5e8f9b0848c8c0faac9ee2ff5ed786a8c0862c6593e"
 
 [[files]]
 file = "config/CustomOreGen/CustomOreGen_Config.xml"
@@ -11093,7 +11093,7 @@ metafile = true
 
 [[files]]
 file = "mods/betterloadingscreen.pw.toml"
-hash = "de1fb4f2920f9c22e6c16f48b88a0479feb1767ec83f9755d062351c7f6e68b6"
+hash = "2ea75ee24bab0ff1e141f14003b3b70281fd79811c0cf07a2c90c6b70ee379f6"
 metafile = true
 
 [[files]]
@@ -11243,7 +11243,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-main-menu.pw.toml"
-hash = "c3d657daad32a2971365845519dfc080a9fc4a74c7906e6a85380f06b2c14317"
+hash = "6025670ff14b61a43e84e12d33cdd3c4d1761e981ce2fb5d1639b30382d0141f"
 metafile = true
 
 [[files]]
