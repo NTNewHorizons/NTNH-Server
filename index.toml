@@ -30,11 +30,11 @@ hash = "ee77a2420c3685191d6a227fd2ed188890667a14d0b7159ac6f4a51bfbcef317"
 
 [[files]]
 file = "config/AppliedEnergistics2/CustomRecipes.cfg"
-hash = "e4c7b7bade81d9f3763c0203cf28a4491ee2aa06bcd4846bc0e66bc028e3ea4a"
+hash = "26ff293847bef3a4c3b7aca3e77c5a7ba0033035d886fdea5a81619fe1985c43"
 
 [[files]]
 file = "config/AppliedEnergistics2/Facades.cfg"
-hash = "805ecd35d1977f2c61829d79888032272aa4ab80a77914e96da58f8593aa5d6d"
+hash = "a68bb740cced46cb4e208a8b54dd826914acc746144e7cf1f85d788e5dd5f0a1"
 
 [[files]]
 file = "config/AppliedEnergistics2/MeteoriteLootTable.json"
@@ -1482,7 +1482,7 @@ hash = "fcd0f9aca1655912fe4981a5b0fb8d8f290cf11e68270b686fe7ab0efed21b4c"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests.json"
-hash = "bf958542f679a845f012faf9c4eaedd88146e657d1701d338379f435417af256"
+hash = "cbd1decf78c0c84038e658518284ef46e28e60361651019d6f7c3e3d04708943"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/AdvancedLogistic-vNAB2bS7S9uSc1gAlAccnA==/AUTOCALAutomatic-t2HnBelkRiKkjGv9JoKjLw==.json"
@@ -1499,6 +1499,10 @@ hash = "7f806565134afe245585e692aa64efcb78c1d460c0afd0c4c7e2bfff45380564"
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/AdvancedLogistic-vNAB2bS7S9uSc1gAlAccnA==/BetterConveyors-Jss-h7UPRO2s89rbuH-28g==.json"
 hash = "df152e3545023c07b225381c6c94ad070f76de32e0129251503b8d3a95ed0915"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/AdvancedLogistic-vNAB2bS7S9uSc1gAlAccnA==/CalculationRelay-v4FOWhxEAx_bgeYsHf5Y0w==.json"
+hash = "3bf3f1ca63f9998908fe77b84d275bea880394ec0d6c431cbee0a26b2998fdf1"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/AdvancedLogistic-vNAB2bS7S9uSc1gAlAccnA==/CartsandBoats-8YCwQJgBRnumej8P7gTyJg==.json"
@@ -1550,7 +1554,7 @@ hash = "0c5e541e018b8c60cd1834ea2106ffe7c8265ab68f2dff69cf237c989049705b"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/AdvancedLogistic-vNAB2bS7S9uSc1gAlAccnA==/FluidOverflow-MTiLxFNwSxKjViwIaQJePA==.json"
-hash = "edb9a5baa0e5aecbb460295f1f229f6ecc26f5a21d48ea1dd7c065ebffadad4f"
+hash = "abbbb993fa210a6e8f88b28f723b844c1fcf12f489198ac430b9851ca2b12c65"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/AdvancedLogistic-vNAB2bS7S9uSc1gAlAccnA==/FluidValvewithCo-LXd2_iAxRP-cveht4mJR7Q==.json"
@@ -2029,6 +2033,10 @@ file = "config/betterquesting/DefaultQuests/QuestLines/Arsenal-OZJv86d2QQmFjj0k9
 hash = "7effd0ec9ac73722abde860243a2647d7dd6d8a7b68c58784d13a29250447fb6"
 
 [[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/Anthrax-1HYH3TKkQU_eojyRrt4kbw==.json"
+hash = "0357bd45838ac4ea57e178e2363a382204d585269dcee2ccba4f91dd4c6f51a9"
+
+[[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/AntiMaterielRifl-2Y3HmfI4SVu2jlwlnGGJGw==.json"
 hash = "dde865212a02a19079ba0e809e69becce023f7ef786c09bab11027228a7a487b"
 
@@ -2154,7 +2162,7 @@ hash = "4eb88c8d78c10e7d06cc9db74d5c73f6d720af7ac4ed7740f6d055a2d98338b3"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/DeadMansSwitch-KINmKqKGTpOds9wJa4W_xA==.json"
-hash = "1c94ce07b0796fbd4d5ea92728fc40c0f47081b56b7113f0203eaf95f9c08ead"
+hash = "e94a810d4786a045d7195eee6adc81669b3f59315d44046163391792ae2b11e0"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/Desh-AAAAAAAAAAAAAAAAAAAAQg==.json"
@@ -2170,7 +2178,7 @@ hash = "742fce2bb88c8072fe64ee936962af7bc6845b15422e18bd19ea18f4324200a2"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/Detonators-yjugmauQSmqJX22c_gCmDA==.json"
-hash = "c6179aeb838149aab4790e043cb834cf27b557d8f9877f03fe71aa5f4e62bdbe"
+hash = "ba61166faf2fd35ae86d9b4701493363f3ffa3ee086fdeaf4ead5968036a600e"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/DieselPoweredSui-v6xPiOaqTQqGd3K_KGnByA==.json"
@@ -2266,7 +2274,7 @@ hash = "7fbeeb152ae14cee64025a695565e4d413291107c0419a28702b763abc3773b2"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/GunMaintenance-jG-ZfmZ3QgqyBQA7lEVgTg==.json"
-hash = "4f515cd12c655628d0d1261c5f358e89d60878543f09911a37b57f31a15bec7f"
+hash = "41a65d8b8d28521cf9430f62b331e2cf6b9acba9ccdae195961cc1a16b9e9c6e"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/Gunmetal-Wb1-riYXTUOKjc7EBCAmTg==.json"
@@ -2562,7 +2570,7 @@ hash = "1103a2e764f1222255dd0953d60383c16d1e95473eff52e7c8bd90f77571a65d"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/RefuelingStation-gv70D0MXTnWt1EiNzhmJug==.json"
-hash = "36382addd6639bc7590e69549b4321ee49799803c7f9070aa057cb002c2c843e"
+hash = "f3dc788746578e8fe81c9ff4ff81a50aa5658d347696d9410c9526e877753f2f"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/RemnantsPowerArm-YBMp_N7iTLeKt5htR1GVaQ==.json"
@@ -3151,6 +3159,10 @@ hash = "285782c1585df7ae1cafd0ff5a21d38be8996b6babcd4f0f470012ad02edba81"
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/Bobmazon-IAP1AGA2TV-TtMAv_QMrIA==.json"
 hash = "582a7c82ee20dde7b3a999b1a8b7a0c47dcd1d5b16b58c6472ba77df5a37967a"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/BogDirt-1kfIcU18pgY2E8Xa-FMyaw==.json"
+hash = "0c0ccbe3bc271d46cd126c402e08e8a9922d97e791f49e565347cd3a33f87e9e"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/BoilerandSteamCo-AAAAAAAAAAAAAAAAAAAAVQ==.json"
@@ -4813,6 +4825,10 @@ file = "config/betterquesting/DefaultQuests/QuestLines/LV4EndGame-AAAAAAAAAAAAAA
 hash = "2e13802b715b380f0753f0f9eefb997689bac82216337606b9f1d9235f02b303"
 
 [[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/OrbitalAntiSatel-UQufpsHp4KXfOZjGDjunAA==.json"
+hash = "68060ceb23f92f5521fb0d15d7a0fab9ab02af34532dc168b3cc67e56d65557e"
+
+[[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/OrbitalData-iBuyLOsSRcGJ6QBSIPZgMA==.json"
 hash = "6a88ac95809d4264ff5e60db1209fd27b0a675edcbc8fa213073cbbc38e86bd4"
 
@@ -4847,6 +4863,10 @@ hash = "511109a9db6fe8d05a1c83dabb40536175aabd534688f44c142cd30757085ecf"
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/RosenbergPestCon-dE1MhW7WQaGmSYMqKRDc7A==.json"
 hash = "ab43b2e5bf1d3bfbca71d88a0793fe28f080c75844ece05530558b2d102ec4dd"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/SatelliteTrackin-bmRTwB6YD1NkDBP-DCh5pQ==.json"
+hash = "7ee51210a713c0c64c04339dbec7e52d9ef6c8e4ec5a41170c60c0e1fe0ffc70"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/SchrabidiumHamme-AAAAAAAAAAAAAAAAAAABMA==.json"
@@ -5521,6 +5541,10 @@ file = "config/betterquesting/DefaultQuests/Quests/AdvancedLogistic-vNAB2bS7S9uS
 hash = "3ec8086b55f9c35b69001c2955821ba076a99ae7fb3f57e67de1d99a2f1ebd27"
 
 [[files]]
+file = "config/betterquesting/DefaultQuests/Quests/AdvancedLogistic-vNAB2bS7S9uSc1gAlAccnA==/CalculationRelay-v4FOWhxEAx_bgeYsHf5Y0w==.json"
+hash = "dccb91dd0f0a72edbba022ab074f8d1b5b12d0c2d8798522f288131d1e498b39"
+
+[[files]]
 file = "config/betterquesting/DefaultQuests/Quests/AdvancedLogistic-vNAB2bS7S9uSc1gAlAccnA==/CartsandBoats-8YCwQJgBRnumej8P7gTyJg==.json"
 hash = "0edea71024f63f3e9d1bd38b7646500d963223a83255975d34559d4f2f9e1aa3"
 
@@ -6021,6 +6045,10 @@ file = "config/betterquesting/DefaultQuests/Quests/Arsenal-OZJv86d2QQmFjj0k9oaGZ
 hash = "181e9e0016a1324b7b1d61e54d2ed7b4a2c3b0cc1925854285a5ae7d7829db6d"
 
 [[files]]
+file = "config/betterquesting/DefaultQuests/Quests/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/Anthrax-1HYH3TKkQU_eojyRrt4kbw==.json"
+hash = "7d9479122c1c69a7ff30a4bed3a3a526dfcdb30312f1a37484112bf70f2bce1a"
+
+[[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/AntiMaterielRifl-2Y3HmfI4SVu2jlwlnGGJGw==.json"
 hash = "e60131ff0d242045c40a412948e05bba60a87210d5d33a9cbdca1d2eb1f8f0e3"
 
@@ -6062,7 +6090,7 @@ hash = "5b8ff53b4d13a53ccb683c5860f64e4cad64fbb3d1a309d2fda219ccdaffa8b7"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/BlackHoleMissile-6-B_BBXyRgyZvHBu_XqQCg==.json"
-hash = "d591e09d26b1cbe15ac30c9bd7d7ee7b691a27f291734d75b161f04f5bbdc6e0"
+hash = "f2cbb23ddccca5b736b2cbf67d8b197c94d8991cc98f76bfe510e2ddcaa447ea"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/BottleofScrumpy-5PgjMuk7QZ2s-HDU01Fjxw==.json"
@@ -6318,7 +6346,7 @@ hash = "295e82b0b76ad151ac60f21848a48bc0ddf1f1cec4515cf9438db3813431384b"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/LuckyCharms-69HyOPIAQ5a6G46BscViMw==.json"
-hash = "f72057db59f46440ce9587338e624ce1e3fd6636080c31df8f5a42062745c973"
+hash = "c37e3565098ae8c567f4fdad970d36394f00e7edb7db37e166d827245b776a67"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/LunarCyberneticA-iHD-hU2bSL-Jb3J86U6IsQ==.json"
@@ -6646,7 +6674,7 @@ hash = "267b05317d9639ebce4dfe3a93248b5d2b0c7dd0e5a18f78298485a76572bd7a"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/WeaponSteelRefit-yOupbtAaRXC5j1qsKZ0UQw==.json"
-hash = "1122905a0eea7c945ee53c9f25bcd540c9af754d157bcfed4b689e640439954d"
+hash = "eb222794139fbfa38c6d4ec3de570e23d71e5339a654b96bf6b7d6ef4fb63bb4"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Arsenal-OZJv86d2QQmFjj0k9oaGZw==/WildPegasusDryWh-ReTUKG9pRLGhuO3_RdSqfw==.json"
@@ -6946,7 +6974,7 @@ hash = "886fec0d0bb376bb83f7785c5159f278751e4a6545951d2d5d0d11a361d79e4b"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/AmmoPressandGuns-AAAAAAAAAAAAAAAAAAAAaA==.json"
-hash = "cdd58dbe830130003a9a8970409d49047686cf078f0606aea4b88cdd0b6364fd"
+hash = "ec5325863bfd91cda117e191421766f4888514666fc478766b4f481b04039f94"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/AnalogCircuitBoa-AAAAAAAAAAAAAAAAAAAAFA==.json"
@@ -6958,15 +6986,15 @@ hash = "a51a16822d31fb3f1a79960a560abc5e043be4847f1247c48e3561c78fba8dec"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/ArcWelder-AAAAAAAAAAAAAAAAAAAAHw==.json"
-hash = "40c3853ad16115c399da1d33ab82517e55ef836745a0958ac9efecb6377b63a0"
+hash = "d289648ae5fc87f37f12fb2cc98681651ff5593cefe25c823ffba71484c3ff4d"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/AssemblyMachine-AAAAAAAAAAAAAAAAAAAAGQ==.json"
-hash = "e090300c22b986a584391d76167711790bd1174c94f31b9777dadb19fdcff8a2"
+hash = "212c16111c0df57e0f2b2de12ed90aa72332f01d6df41649ce7cc39d4069a680"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/AutomaticBuzzSaw-AAAAAAAAAAAAAAAAAAAA0A==.json"
-hash = "00b7afdcc36784af63c5e39c5bb428079da7e61c777bdfce8bcc186bd9278f31"
+hash = "522fe63f211b3fe43167974b98dec23acd4e73a4239cc63c6086dbd78be86eaf"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/AutomaticThreshe-3o6RE2fyQyaYt65j_dZ2HQ==.json"
@@ -6997,8 +7025,12 @@ file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAA
 hash = "4c305bbff086a2955a616c89a2a0dd8832327a3fbd1fca854c601db59d1a4e09"
 
 [[files]]
+file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/BogDirt-1kfIcU18pgY2E8Xa-FMyaw==.json"
+hash = "f69877881a31673b7718dcd67a2329a776390b331123aba8668705724d6d32c1"
+
+[[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/BoilerandSteamCo-AAAAAAAAAAAAAAAAAAAAVQ==.json"
-hash = "6bd8f371dd26998bf785a962b1c230ad3cbe5915381075c7f92d41a7e4e3296d"
+hash = "761503444d40d8a8e41547f7cc1c6a083582a104d26762ea1221370fd09d2a8a"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/Borax-X2y9x1t8TU2ou8QN6k-24g==.json"
@@ -7006,7 +7038,7 @@ hash = "6300266a7a85af22e21553260afebb626e15c2c11c7fecb19de903e9efcc3306"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/BurnerPress-AAAAAAAAAAAAAAAAAAAABA==.json"
-hash = "81077902459d9fe60d2bb36babc9b04bdda0ae7c65bc6318603cdcd75417d939"
+hash = "c9f5b0834123d82b0d6cca49115504bf757fa21b367b5178119597dd4f509fd3"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/CableNetworkAnal-9FPuQxhjSHmPmrCwdfRZRw==.json"
@@ -7030,7 +7062,7 @@ hash = "02102664015c4abb7684675600fff939ec630a7279e3bfd26453bfe3007bfcc3"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/ChemicalPlant-AAAAAAAAAAAAAAAAAAAAIg==.json"
-hash = "d92141a1d1956fa1b0be7299fb9a609ee10890fe35d1869938055e9b84930e69"
+hash = "5485cab4c420ca8840b4068a681f7b4a5b5dc1a7372acd4f1c6ded1d78580857"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/Cladding-UKkcpXk3SEWHXLIVC5VTDg==.json"
@@ -7046,7 +7078,7 @@ hash = "62fd70bd89b24c62296ec58f43307cde2df2ce5868c65fc915710af2d6f26ef8"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/CombinationOven-AAAAAAAAAAAAAAAAAAAAIQ==.json"
-hash = "ceee69a80c859666705136127878916217d121c27e6cd13f9a201d6db53e89e7"
+hash = "ac38a34c16ecee15b69b8995e71940d3b7507869628a73be0f6d8334dc66e28c"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/CratesandLoot-6qwZelyNSkKyUFsrg0WJ7Q==.json"
@@ -7078,7 +7110,7 @@ hash = "06787eb6256e0b19c1b2d95b1aa46ed539b229b3e4572e8c48f78108951cd2bf"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/DrainagePipe-AAAAAAAAAAAAAAAAAAABdg==.json"
-hash = "834b05d27be966af9d7f20249984beecb7341026d78d52752cd46e6f012a8726"
+hash = "036814f2b50a758482aeb796b2a9219926ab0b8cce2dcd0f25662888dd522f75"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/EarthFakenews-k52bjd5MTbefEXwVh0HLiw==.json"
@@ -7094,7 +7126,7 @@ hash = "0b3dcb1c78a21b9157d97eddf9b8987d0421e36130ec475b006a3b2b55de9510"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/EnergyCables-AAAAAAAAAAAAAAAAAAAAEQ==.json"
-hash = "3609e5da549cce22614eb419348b10b4eb1b0df131d4cad84d41b1efdf0f7a61"
+hash = "2ff777d7b2d3f96c50d1d87ed99d5d13f98e2daed203eeca67ebc0efd73e2fd0"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/FlareStack-4i9qqJhbSgC0UQ8pB9PD4g==.json"
@@ -7158,7 +7190,7 @@ hash = "2f45140e4e1308c63a4c05e5cbd3f87f89659ab817410981c8b21be8dc1ae3fe"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/IndustrialMixer-AAAAAAAAAAAAAAAAAAAA0w==.json"
-hash = "edf49cd8abbffee658745cb6157ee304c083667f8196b4512dfd0d9791e2d55f"
+hash = "335eb645fed6f7bc92cbc570aaa7857ba1de3d555614bf41218a4d93ce03a199"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/InfiniteWaterSou-gWyCk5zlQlWAPGdwFXhTaQ==.json"
@@ -7190,7 +7222,7 @@ hash = "21aa9475e5f712a10a3c2a78a5779ee928d9a9a4355b0c13d455abb6d8e0f9a0"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/MiningCharge-AAAAAAAAAAAAAAAAAAAAhQ==.json"
-hash = "41a4b147282246180c49832b83be05352952c4ddb0b896443c4e7bd2a213180d"
+hash = "74a23bbdf4aec29cbf4d02178a877872c9c3c60c338e5f279cb01868e120c30e"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/MorePipesandCabl-NnO0scFDQlyO8s_k8vy7ng==.json"
@@ -7238,7 +7270,7 @@ hash = "60d3cf12ce8384a88a3be846be94493e48d11a95c1ce62810cce55a4a516faa2"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/PlayerDecontamin-AAAAAAAAAAAAAAAAAAABCw==.json"
-hash = "a369e7cc0c870c3b930ddeacd86ccef2be1dda0983cd869a675aed64a62f80c5"
+hash = "72378cbdc5a91157fc38de2f911a67ec83011c49f8f24b1b9aca77f02b778474"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/PollutionDetecto-AAAAAAAAAAAAAAAAAAAAEg==.json"
@@ -7274,7 +7306,7 @@ hash = "221ca64d28fd399e3e0e18f02af389893a71f3bc0dbbe77bcf136e0ff7c0ecc3"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/RotaryFurnace-AAAAAAAAAAAAAAAAAAAAPQ==.json"
-hash = "c53b2071d8d22b00bd2cda9c3c7f21bbb6de3bb0b1067d50effcdc3a03f65677"
+hash = "b32ae7531b55e633ed84ba36722a2c5ec1ee597f879c5abae1e5f6ac64e3a8a6"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/RuinsoftheOldWor-pe-iquEGRiKCIfVsmO4nag==.json"
@@ -7290,7 +7322,7 @@ hash = "2f18102c77b4888f03bbc196c9c8eeeb1506c02fc9a062bc74ff91ca7156f205"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/Shredder-AAAAAAAAAAAAAAAAAAAAGg==.json"
-hash = "d037b0c99729c41dac1c899985b4aaaee6536dee7e24fcb946ab6e4471b93b03"
+hash = "f938ca83fbf7579f65cd5d30b3f1228435d6e90c1728b111bf95f4ccd7439556"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/Sieving-CAGBwqHLQBStKodq03kwyw==.json"
@@ -7306,11 +7338,11 @@ hash = "1e5d4b4e3b3416e3a6432c0f8d00dec3552e2334b4ae0577173bbc3ad08f254b"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/SolarTowerBoiler-AAAAAAAAAAAAAAAAAAAAYg==.json"
-hash = "ccbb22082be479f9419bbb46a013d90c2654aa34799a81813fecfa32f4fa8858"
+hash = "d275a3d255a28a64ef2e8f5fc8040cb9cf28b37c5d1f4b1fb2404890afe7ec3c"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/SolderingStation-AAAAAAAAAAAAAAAAAAAAHA==.json"
-hash = "5d84210e6518b268b90fb1016bb54c28d7d0d58bd38fc634945c1b74ca9a9a92"
+hash = "535071906d5c25867f82a6acd9557a2dc95ad9386db8c7b28aa14a6a2ac3bcce"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/SpecialBarrels-Z3PZSL9BSaWiFe-1PZAAwg==.json"
@@ -7326,7 +7358,7 @@ hash = "4b8b1b67101d1adfbdf6b9f996a48b738d3be03eb5d90862b552c59882cbd4ec"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/SteelAnvil-AAAAAAAAAAAAAAAAAAAAuw==.json"
-hash = "2da5283ab8f9f912da5a33a9cd56aa39d7acfd628d3333509ae75e55dac1f67b"
+hash = "67de04e9349862c240fb3039d0e35c43566915ad3ddd7abff859fea11b779fe0"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/SteelFurnace-GOACXA8jRc-SMNzk2CsNUQ==.json"
@@ -7362,7 +7394,7 @@ hash = "79fed83249eb6c3d9c571d5cb761e443dae49cf7131f7fc97f1b702afd4ae170"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/StrandCaster-AAAAAAAAAAAAAAAAAAAAJA==.json"
-hash = "150d23d74014591ab1ae57290d773e0a8bbf42c29857f1230d38331de51c8e20"
+hash = "49a44ef489db14821ebf0972e80ffc754f92953bc01694ae362fb11ae69ab7f5"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/StrawberryIceCre-bXgPsVSbTy6Az8yENEF99w==.json"
@@ -7402,7 +7434,7 @@ hash = "644f5023c44d8f919bda16db32476a9634d2d5726fab6230e2b3e8d617886469"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/AuxiliaryCooling-AAAAAAAAAAAAAAAAAAAASA==.json"
-hash = "9ebc8bd2f0f11ee149146e301e1f962656021722eb6a65c026c83a94d9cc3672"
+hash = "36858aea5fc5f5bb0e24f1ebd0ce4215b4062818ecbd410f3ed0a8283847c779"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/Bakelite-AAAAAAAAAAAAAAAAAAAAQQ==.json"
@@ -7414,11 +7446,11 @@ hash = "28ea202082079bf9cd5eb57ac61b88f23679fa48f6c803bdbae43d2edb15b9b6"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/BasicOilProcessi-AAAAAAAAAAAAAAAAAAAALw==.json"
-hash = "2697bdfcdf3e0f2a15eec3d4e2032b0a35657ceb6b8e041873984eb53df53c56"
+hash = "3da335f5eb9bb66b7b15e4742ea5c2acb264ddd30368956624404f2f943c86e4"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/BedrockOreProces-AAAAAAAAAAAAAAAAAAAALA==.json"
-hash = "c72ce8470b90f7400d3922c9cf6fc73d40d99d19373501b9e31d9ad2ef279349"
+hash = "2854213bb9649fc325146763518033704e64bfb7495c2135271c54b6ae7aa581"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/BuildersJetpack-29G7ZU9QSsOzQKTBCcpe9Q==.json"
@@ -7426,11 +7458,11 @@ hash = "450884744ae466df3d9ee0ccfd73a90ba62c469c869e6de25310402af00200f6"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/CatalyticCrackin-AAAAAAAAAAAAAAAAAAAAOw==.json"
-hash = "26a85654752a7a17d29f2b56e7de2aaf5263b7506949133bfabb42d641b74e12"
+hash = "c92d5d4df5d57ebb917ab0db0e8ce84f794651921b0a3ff86072805efadf5fd3"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/Centrifuge-AAAAAAAAAAAAAAAAAAAAUg==.json"
-hash = "d44365d6969e7c67723a2c134c1b960b205bb887a34e91f517390ffe845fe4b3"
+hash = "587be07dea9fc174a5a42b122ad666a4299af7b686343d32c5fcf1c38d6ad0e6"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/Chlorocalcite-fjJrbKoBSUq7eosZ1wKTsA==.json"
@@ -7438,11 +7470,11 @@ hash = "3aef7abc588c4b6732f8a37e3eb754cb8c1afa50b3450c828801f3d473fca164"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/CokerUnit-AAAAAAAAAAAAAAAAAAAARQ==.json"
-hash = "1b968dc61d2e16743b6875ec1e826b91eecebc60d66db768132a34e083e7c281"
+hash = "7231b4079641e5f77531275631575eee9ee6cfeffd5e18c8329f37fd22c98a17"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/Cyclotron-AAAAAAAAAAAAAAAAAAAA1g==.json"
-hash = "c9c8e2d2db0447d5b4f5b3e20ee3e9d35b3f574943854813e366d7aaf68db2ae"
+hash = "76e6b88e682d006774db24795634944ad53fc472bed2e1b912ad0ac08b2f6b84"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/Delinquent-nwCUMdHpQjykUlIVNW7Bcw==.json"
@@ -7454,11 +7486,11 @@ hash = "e8e3072f01c2ddc7e7e644b87c50ed93a58e505c15f51eaba97cf57f6c14d43f"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/Derrick-AAAAAAAAAAAAAAAAAAAAKw==.json"
-hash = "30852fa91f13ab13929be7646d2d4fde51dad4d111423abe0bd9c28aa155583f"
+hash = "c83cfe842069c25a2259b6ad6139d27db33c9ca7847807db61042856bf49fd39"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/DeshAnvil-AAAAAAAAAAAAAAAAAAAAPA==.json"
-hash = "c1d2be73e0112a171e773dd037b10cf468a726be028b1a817a74548f277e64a0"
+hash = "bdc5bc23bd1110ce50b79fd77a1f2e379708fd6efff7055e3f31dff22dcf0598"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/DeshCrate-4lMaTH3cQzqRgi3YSqPyCw==.json"
@@ -7474,11 +7506,11 @@ hash = "c905cf0d57afbaab8b5c4025fdf6e66edcbb530f084741714204c5bbd7949b37"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/ElectricArcFurna-AAAAAAAAAAAAAAAAAAAAHg==.json"
-hash = "ff7891db433354695902105067b53697553248befacd8446666c3269a42f215b"
+hash = "6c12737b7c28ce4f08f9358a842936ab84d5f5e1efbd8269c2f3ad507607aaa1"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/ElectricGroundwa-AAAAAAAAAAAAAAAAAAAAUw==.json"
-hash = "f3c0e7ea6240434caed362e32435f71e66b1a548692d7d77f09db850031a3a1b"
+hash = "54ec3e969815d059c01dbd7a15f07d5794d1825ce6fedc197b3908015e52d091"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/ElectricHeater-y5X_GkG2QziXhOeMVtKCyA==.json"
@@ -7490,7 +7522,7 @@ hash = "bac7a534237a0de97b36a4f82d42e62a0bbfdfc70816ae74391906576d74f0d4"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/ElectrolysisMach-AAAAAAAAAAAAAAAAAAAAzA==.json"
-hash = "dabdd933d4960cf8daaa49baeaf04f3c997910c6537c2bdf148bad2c0ce897f9"
+hash = "6a6eaac012f886208ecc580ca1a918af23b7145fd65bc63998b3e5eef42c13d1"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/EmitterUpgrades-689AwMYdQ0euKTXEhExyLw==.json"
@@ -7514,7 +7546,7 @@ hash = "fb40e119d24137af20d89d8920f0fe17e9fb222334ef2288b8dc13e2a9bc6028"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/HydraulicFrackin-AAAAAAAAAAAAAAAAAAAAUQ==.json"
-hash = "4d79ed5b28358afaf49cdc3e9d35769d65a044295839eb1b7f92eec7aecaa1ff"
+hash = "ab5da2f9068fc6a1b2d9340cf0ce3d869d6513f12b48bea88200ee244af0f7d5"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/Ilmenite-VxU7Oz3BRwapgbxJ9UnpaQ==.json"
@@ -7526,19 +7558,19 @@ hash = "e1e011ab0b6c16c78a004dd2e86a754cc73c2108a52f79cecf3456c9f205ea47"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/IndustrialBoiler-AAAAAAAAAAAAAAAAAAAAPw==.json"
-hash = "2a9bd1682bfe1492afa8c624a85210aed203b075730a462d16db0776a4e949fc"
+hash = "fe068aec715fae061fe13e5c2f4c2786a787eed8aa5a920a4aa988ab771fbea4"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/IndustrialLiquif-AAAAAAAAAAAAAAAAAAAAWA==.json"
-hash = "c204660daa8c29bc763b59c58beaa2089fe79a80b726fe55e2d42f8b6ae1a55d"
+hash = "aec1774ce40dff4e67539fcc764849150cc4efa039e8a4bfb064284a558fd823"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/IndustrialSolidi-AAAAAAAAAAAAAAAAAAAAVw==.json"
-hash = "f20e3b5357b116431ea82461d7fb279a471d02013974cb349e7b7d4eedecc143"
+hash = "308795a6205bf2e63b70a69eeeb179c14e3fb7e9e9b90fed57966c87874c5c0b"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/IndustrialSteamT-AAAAAAAAAAAAAAAAAAAARA==.json"
-hash = "f3a0e2625b4c92559484d49d610ba3e2fb23ccdb30a21684b4fec27f5367c4b6"
+hash = "34ca1962fdf373289657be8309424bd634664d0a8a34dab731ceef02932dcfeb"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/IntegratedCircui-AAAAAAAAAAAAAAAAAAAAIA==.json"
@@ -7554,7 +7586,7 @@ hash = "0c2254f651cc517c4db1df515638a8c9dbc579d7037d176bf37780553b526d09"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/LaunchPad-AAAAAAAAAAAAAAAAAAAAaw==.json"
-hash = "f41a57429ee40888ca726643537e1b76c175f8bc84a6c371a22772074d2742fc"
+hash = "f397213699096a1d61b11e7b2b9fcc9bf5deca6481b6e14964b8f8fc8b9748ff"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/MeteoriteMetal-KSqXQ1jmSZ2W9QeP0P7GNg==.json"
@@ -7574,7 +7606,7 @@ hash = "dc0c035628f67fbc159afaf195b08997ee3dfc0bc6e7747031c38162f70d0465"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/OreAcidizer-AAAAAAAAAAAAAAAAAAAATw==.json"
-hash = "5fb7473756249c758ea2a82897a044743252c8b7209d5980b1d1499145b1e44c"
+hash = "ccd39f36f446f5320ed22492bd56b6fc9ae9e2ae80765ae47b1c2e7086499591"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/OreProcessingUpg-VvJYIAi2T2mSpxNnJAr8_A==.json"
@@ -7598,7 +7630,7 @@ hash = "ac5d5f6ef5f13a018bfccd8fac26fb7c825f215c5507add8908352371790c47a"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/Pumpjack-AAAAAAAAAAAAAAAAAAAATg==.json"
-hash = "9db59d30135913d97409381bcb38cc0cfbafef12c953f574361dede1a3819e1d"
+hash = "72f3d4393a730a203878aefccf2df96dccf811fb29c389b505f5fb59ae07cf59"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/RadiationAbsorbe-0BDn6BvJTCqX-K9uPL06vg==.json"
@@ -7658,7 +7690,7 @@ hash = "f15269d2f4c664ff9dc2537efd7a8620671df58262280e23e6de645b7d46e9f3"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/Tank-AAAAAAAAAAAAAAAAAAAAXg==.json"
-hash = "5f429ef97e91d278cdabc3dbfa21f89708f61044117a40511a11a115e1bde1e7"
+hash = "eaba3978900fecf7098c20803595ac055c8b87579ac38d3a316e52b6879bda05"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/Teleporter-refh8r3gQyavrC4KgSeWkw==.json"
@@ -8002,7 +8034,7 @@ hash = "7e3f9e17bb574dac35fd48b2534f976aff76f22ebdb39c81c9a0338c3812ee67"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/CoolingTower-AAAAAAAAAAAAAAAAAAAAdQ==.json"
-hash = "7d05ab65004e77bf33a953317fbcf77c3ab5072fcdb287672cfb7f7bdf22bb07"
+hash = "86ac8fff0cc4bc05ae977d42657bc0d75dccd9d5723a4e7d4ee20bb4b61d59a9"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/CrystallineFulle-AAAAAAAAAAAAAAAAAAAAww==.json"
@@ -8022,7 +8054,7 @@ hash = "0faf0a78de69de83d2f11ac834e87389a1ead1142a4dc678c08e0ce61ed90058"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/FELandSILEX-AAAAAAAAAAAAAAAAAAAAQw==.json"
-hash = "057bf393dcd5565b171becfe21798212aa60f93b29c92a3606d38d50bc68dc63"
+hash = "74b79657ebfb3d1c43bb3d336009c35381da72cef41051478d4315e141308899"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/FerricSchrabidat-AAAAAAAAAAAAAAAAAAAAuA==.json"
@@ -8034,7 +8066,7 @@ hash = "6609ec0294a53579af70a99620d6f51e412c9d6035d975a3e8535dc174ea0a0b"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/FerrouraniumAnvi-AAAAAAAAAAAAAAAAAAAAbw==.json"
-hash = "b61f270f4ff575a4f92b8dad13265d3f64b3be3b6e8359ab7a408f4aedb45355"
+hash = "421705f2c03daf136efda6bd31f34b357d26222af8d210b7e45816e7bc5eb6aa"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/FissileMaterials-X6nUcp16QUqawLXQTqFTBw==.json"
@@ -8074,7 +8106,7 @@ hash = "0a7798e6266f81703f230ad91544af153df451ab224a1e94eae496530f9e2765"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/HeavyMagneticSto-AAAAAAAAAAAAAAAAAAAAkA==.json"
-hash = "ee6187818bf9d53e2489b61faf8525a8bec4f87d9a103b9856999b03894ecd98"
+hash = "e66991c53feba46fe817997f2d06a765195ea6df5fdfba2825d8bf3a8d281321"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/Helium4-mPHQk4_mRqi6o2onNs9qgg==.json"
@@ -8090,7 +8122,7 @@ hash = "d36f6271e0bf8fedd86b3dfec8cb3977864f3974ffc6458420c9649be8d22609"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/HighPowerSteamCo-AAAAAAAAAAAAAAAAAAAA0Q==.json"
-hash = "b9e75f795a91c5af8e1298cb8a48817413d956cad796b6a0f39964f7926ad489"
+hash = "b882254bd1754e0358525abf4c9b59eeaca15ef172afaf42439f6227ebcd3a08"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/HoustonWeHaveaSi-ocylWycmSd6r-mvYENYGEw==.json"
@@ -8114,7 +8146,7 @@ hash = "3d0c4f4842bdf4894a50565aeb8a6ac37b78a428ee416d553d3d9ba416377b93"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/LeviathanSteamTu-AAAAAAAAAAAAAAAAAAAA1Q==.json"
-hash = "fb06ebbf7f163d73fb0f8e3c9a63b9a8c67a57036f5f475b26a64307ad6d03df"
+hash = "3a5abeb3ca137fd563907efedd5505f353806e0e89263640ac79adb366509560"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/LiquidatorMedal-AAAAAAAAAAAAAAAAAAAALQ==.json"
@@ -8134,7 +8166,7 @@ hash = "ccc546ee9bec7233c20f36e4242c6a2554a4235d09e2545e611adad05df64892"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/NeutrinoLens-AAAAAAAAAAAAAAAAAAAAcA==.json"
-hash = "01f1631150ee9d2901fe00c3761b3d76590660be74066b1528ea81679c6738f5"
+hash = "8337c6619f6984dadb81cea26bb5cbabc3559a3a6d4d4cf8f5da6d762f7982cf"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/NuclearFuelProce-7rFMNl3iSCOD-dpsKLAANQ==.json"
@@ -8166,7 +8198,7 @@ hash = "8fac359ab7640c1abae0696052616997b6b4abb0943ad483fc00f6351f805cba"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/PWR-AAAAAAAAAAAAAAAAAAAACg==.json"
-hash = "4fb6fce7e77938a8490a1093e1cd8f8f9306fdc9a12632e340b524eb53796509"
+hash = "8bf982dd26c0bc50128af698af729f1e38c67d8fbdb22ee6b170ed0346cb269f"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/PWRCoreComponent-aAuh9o1iTsuyn0JyOeFENw==.json"
@@ -8182,7 +8214,7 @@ hash = "61b68e3031c169872c5357ae7094c3fe9c2a79e4512af97c1882b733a43070f3"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/PyrolysisOven-AAAAAAAAAAAAAAAAAAAANg==.json"
-hash = "e618022d64d7f3ea8af16a490aeff0ae799d8a2eac3576d93e1df1acf20b01ec"
+hash = "ecaf47ccd3444e33f855afeb6c806410de348ff609b92f533614128896221b9a"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/RBMK-AAAAAAAAAAAAAAAAAAAAAA==.json"
@@ -8230,7 +8262,7 @@ hash = "9751916d50dff4f1be4424f0a090be3efe8a5742f1ab981a6a27f283ec050e50"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/RadiationPowered-AAAAAAAAAAAAAAAAAAABeA==.json"
-hash = "b88eb270c00cc73aecbb92c0ac0cfa611e14a4cabd83a99c0106654fbc2773de"
+hash = "d388c89f84b98e4992d881b9fa2756f05aee24a331c6c2b36b7d132d6e12efee"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/ReactorAgeAnvils-ymbk4pboSRmxQ0WaVRkaVg==.json"
@@ -8254,7 +8286,7 @@ hash = "f130e3a073694786cb076df6234f709b347dd9ee82ad984180257ad92b7d270c"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/SoyuzFG-AAAAAAAAAAAAAAAAAAAAZw==.json"
-hash = "ebf6e8efc90f5355bdcbd6e14f5830f461ca75429bd2fb7441352c036f1d6676"
+hash = "94e1b9ac8052263ed4faeb38f81eb86806f43a6f8e45129aa4aa8e1b6b5f098e"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/SpaceLaboratory-D9pDxj8XRimvGcS1sT0wHQ==.json"
@@ -8290,7 +8322,7 @@ hash = "d29ae71c3b1b53848ba9a6011bf449463d8f7e5266984789f81dcf6f79407b79"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/VacuumRefinery-AAAAAAAAAAAAAAAAAAAAkw==.json"
-hash = "6247b40cab6277d9ee98a34f3928f6c038c80b93f1620bef19cfda0463eccf2a"
+hash = "10088ee92c5ff114ae5dbf46f7388b6d2c1a3a2a2113ac48ed6bb2f06c1af18e"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/VersatileCircuit-AAAAAAAAAAAAAAAAAAAAMA==.json"
@@ -8302,7 +8334,7 @@ hash = "5da1035e6aac09a093600a8f9ade495f9cf3dc7ea488a00b0bc5a8085071d038"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/WatzPowerplant-AAAAAAAAAAAAAAAAAAAApg==.json"
-hash = "0ba3e3f084b4b12badec8524f4b32b5411823a8cf0e6250e7fa01b7a83c83f8e"
+hash = "5c4c42b625d20e2bf0fb4536b8c0687af3450920e31c5bad5e3f83f4b625ad44"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/WeldedTechnetium-AAAAAAAAAAAAAAAAAAAAjg==.json"
@@ -8318,7 +8350,7 @@ hash = "603eb76adef9e9e99311b3a3769ee1512444fb9a7566f63d39c8b0d5b8dc61a6"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/ZIRNOX-AAAAAAAAAAAAAAAAAAAAcg==.json"
-hash = "8340d3b8152b3090f388bb80b395a32580c74022390753fb6e15897139760447"
+hash = "3d8fea03eddb4dbee17630f90da7ea915338a9010ea9ad7cfed5b9e389bb76c4"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/0GAssembler-JPSr8DfOQY2PeUK1AsgLvA==.json"
@@ -8342,7 +8374,7 @@ hash = "fd2dd9412f67a044cd3a402d22056958fa23fdff69aec8e19638b4571c8c0e2b"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/DFC-AAAAAAAAAAAAAAAAAAAANw==.json"
-hash = "8a168314feb2d2cb70f76b0457a4908d3efa87f3fa14eae274dd7837d1bc2bd4"
+hash = "a16b9176e2675df4ed09690ec176a75312c6adaccdc2cf7584195c0ef16a5e43"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/DFCCatalysts-TDprpiPrRUOaFnW8JLtmXg==.json"
@@ -8362,7 +8394,7 @@ hash = "b5f0867e59eba51bc89acc0055f9154747472bb291a74a6e809215a31f77e1d8"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/DineutroniumAnvi-AAAAAAAAAAAAAAAAAAABEA==.json"
-hash = "84a67b4e8e21928765a61b679c6bc4dab5ef738331a688bc82ed6ba844e6a8fa"
+hash = "073f6b3e93beea9ce7cb18f939bf73a2234710a315a1f6c1ced22ac7e2656f93"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/Done-FmWwl9ntTjeMSWhXcVcTdg==.json"
@@ -8374,11 +8406,11 @@ hash = "36948f468d8c5a6c46e64c6df4966deae991ab09faaae5ac359ad4421b07355d"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/ExposureChamber-AAAAAAAAAAAAAAAAAAAAZg==.json"
-hash = "a99c64f80bc692f1f9edb4fb5009142cfbdd4a9528b9111e34ce84e07fc44bd3"
+hash = "b6be640190144989f81ea3f9ba510e53b1c7463be8c1b361f56e25d1e88d1f74"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/FEnSU-AAAAAAAAAAAAAAAAAAABFg==.json"
-hash = "04c5c5cf7d61154ca1988a672304df609b1508f7c934e8af92787d13c3a52960"
+hash = "d3ca4b8739daaaa4d6105fe3efc2cc6245c391dd73c310e2cc8fe137bed1f140"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/GeraldtheConstru-AAAAAAAAAAAAAAAAAAABHw==.json"
@@ -8394,7 +8426,7 @@ hash = "956adfb43dfd03d9201bbbf52ec8a677626ae282f7d8b7b2d79eef302ae425d2"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/ICF-AAAAAAAAAAAAAAAAAAAAig==.json"
-hash = "4a640b36591cb878493cab82f030d2b2776185cd64d7338bd7c6c60dee1eb801"
+hash = "8da8dc731e667a4a31142b1ac1da60d99c3350ac1a6431cd574eefed39afa278"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/ICFFuels-2BKf-swBTG61f8eVn9ynhw==.json"
@@ -8422,7 +8454,11 @@ hash = "efda1815c52cade649b0cf7c16d31b77aaaa627db529454eae8b788df34bbf5e"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/MurkyAnvil-AAAAAAAAAAAAAAAAAAAA_w==.json"
-hash = "04e5b57d2e111c25ce32873a9d0bc972a0ca4b0537c6b47a363b076fc6a5adf6"
+hash = "e057d06027f0d3f34f95acfdb6055de999ed36e397e33d7084a90f7ae48b4ee3"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/OrbitalAntiSatel-UQufpsHp4KXfOZjGDjunAA==.json"
+hash = "df1002db84037c6b110dae54e359d3edeb6d72a38c0f50ff1eadbd2ea968ce53"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/OrbitalData-iBuyLOsSRcGJ6QBSIPZgMA==.json"
@@ -8457,6 +8493,10 @@ file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAA
 hash = "e2f7296eaf07e2162a2de9b54e24b07e86ee255e2c1fe1b49ee774ad29ce2ece"
 
 [[files]]
+file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/SatelliteTrackin-bmRTwB6YD1NkDBP-DCh5pQ==.json"
+hash = "4c041e14d20b113911fedae7f3aab7c80a62e3c48c5b7949e18395c6feb9c34c"
+
+[[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/SchrabidiumHamme-AAAAAAAAAAAAAAAAAAABMA==.json"
 hash = "6eaeb422828df888ff4c08da08049e0e5560b446ceeb1bfb87def9855ad0c131"
 
@@ -8470,7 +8510,7 @@ hash = "587a80fcccaf39463949b48549b23ff8f95693368c4dd5aff38233ccaa8e2067"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/Singularities-SODWeSyJSb-vxvL9SdGcrQ==.json"
-hash = "31f55ff48c52f51ea7f16926961577a33e6d111b68eb6531c7674bd3008d9d95"
+hash = "aec1c78447e52a254cd162082e53f105ab3f117a4d3b5acd0859719a73e51e5b"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/SolidStateQuantu-AAAAAAAAAAAAAAAAAAAAGA==.json"
@@ -8482,7 +8522,7 @@ hash = "619fe8f694dbb28ffc1cfff39470937420938510c492dbfd0cea2112d87122ab"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/SparkSingularity-AAAAAAAAAAAAAAAAAAABFQ==.json"
-hash = "7ec4dc569948da3a79f72d8b4ac913bbb8a77fac24c41bf9f7610978e48fb133"
+hash = "6ff0bf53f07300a630ac4f3d1b0bef95d0dd0cc77560532eb367f49def084a38"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/SparkticleCapsul-4YkuEIBMSD63TGr8fZfnjw==.json"
@@ -8518,7 +8558,7 @@ hash = "19815dd382d03c4f5e47503bea3e86b800042b7ca490cea22f2f7401258b8ee6"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/YharoniteBillet-AAAAAAAAAAAAAAAAAAABKg==.json"
-hash = "9ac99ba8a46465bb4be562c89a7597ecd8e2206c927b375f65624b55999dd536"
+hash = "7c48d3ff9dd1f85b45cf63314d0bb9d542b3a291b16bd4688e629459a08d7e1f"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/AdvancedHazmatSu-7-jaXVNtTausgOChundX0w==.json"
@@ -8638,7 +8678,7 @@ hash = "162739e1a23f29be5dcde052c1f350ef3fb4e0078f6bd4cce2ac88b077c4e023"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/Modpackinformati-5VAtBoWDTLmFNrWxLbn9IA==.json"
-hash = "c64c4203268a309f0fcd1723306148b1cabef0e2829f3ed8e05ebfd1b229d184"
+hash = "83e8bff63a51c26d97d39aea7d840ab1dc344512f5bd97147182c6d6a16da4e9"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MoxerandCustomNu-RG4Ca2ZsTZiCsGsVpZ3c8Q==.json"
@@ -8662,7 +8702,7 @@ hash = "1bc8985429acebe68492aa204fef80d11146171cf752d4bc9f73608492b1095a"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/RedKey-NB6qs0xZSHaY5Sik2IoTxg==.json"
-hash = "773eb2ef2b5bda6f7e485e7b34bf488dbacde024002fd4455a739b09ca84cfa7"
+hash = "8567f94f576c6a3e9d3027227203febcd5d4b682493847ca520b74bba326ef27"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/RichOreDeposits-qoqs0rqiScuK8YiqjTh2gA==.json"
@@ -8710,7 +8750,7 @@ hash = "6b4d9af15908a7428cda64800f34f73f506fe72ca511b9bbb6f48865fbe51d3e"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/TransportDrones-AAAAAAAAAAAAAAAAAAAAdg==.json"
-hash = "f96789543eab9c122a36a3d18ce00126f62959a0cb6f0602020b799385218413"
+hash = "4744004d2bd4da768c8ca580398ac4c0c3e98e54019fee6dad7a7e9fb34d3a6a"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/UsefulTools-AAAAAAAAAAAAAAAAAAAACA==.json"
@@ -9258,7 +9298,7 @@ hash = "25aafed3bd5a1648d722f5697b017a38d9a4ec03072e80e78e1d8edcfefee756"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/template.lang"
-hash = "03047126c77bc06af447a6dfaef66bab91c21b9f998bf08fc2acdf76826ee6b8"
+hash = "b463de62db2835afe4b5b53e02e2b8ea42812ee0af14545823a00abbcdb4e6db"
 
 [[files]]
 file = "config/betterquesting/questbook.cfg"
@@ -9738,7 +9778,7 @@ hash = "e029979ab0ba20280268ca8b1e1d3110310f9914a03a9998d5f93b1cbec4935f"
 
 [[files]]
 file = "config/fastcraft.ini"
-hash = "5f1883c5836373d58391204c43192b64c8486aee1098d3afc6d43cf5cb6f2d45"
+hash = "3f204915400306efcb25c1497a43d4663ac78d48f9b4648fa1f9a4d37e0e8ddd"
 
 [[files]]
 file = "config/fastleafdecay.cfg"
@@ -9810,7 +9850,7 @@ hash = "e290389fda718b234cefac253d4732410faa03d9bcc08f712a7df18b7574aa9e"
 
 [[files]]
 file = "config/hbm.cfg"
-hash = "09c4aa01ed914abb3ddfb86a651658ec44e2a4e3cca6af37e864eb4c2725c83f"
+hash = "fecc7179b52c2bee84b38a43111e5c5cfa79692c3878a0e5c38543cacb660bc1"
 
 [[files]]
 file = "config/hbmConfig/hbmClient.json"
@@ -9838,7 +9878,7 @@ hash = "dc3c9a12ab6fe0ba8ab388d4534a8fec6b4b098a024e8c475c65dce369a9bfc3"
 
 [[files]]
 file = "config/hbmConfig/hbmServer.json"
-hash = "813b5ce31997faffd2e97b2376aadc6371308f71d862f8c4cf3bffec1c3f0168"
+hash = "4fe0dbc837512756cd0e0decbdd4216cb9373c2f27b3f884589b34859b2630c3"
 
 [[files]]
 file = "config/hbmConfig/hbmShapes.json"
@@ -9858,7 +9898,7 @@ hash = "9e409c196f798e02de93e845c93539eb9d370f8cefbb0922671e2f42622ff2a0"
 
 [[files]]
 file = "config/hodgepodgeEarly.properties"
-hash = "49354c5edbe325b17c8e9daeee93e12a7eb46e84b94f79a87692b96f954bed98"
+hash = "a03eaad902af9132b2363620d1b282f27abdf523565222f5195113e710eeea76"
 
 [[files]]
 file = "config/hud.txt"
@@ -9866,7 +9906,7 @@ hash = "bad41f7ca164738ca048c5848b646fdb1c0b5ea3d2822b87e6b3b699dd073a10"
 
 [[files]]
 file = "config/iChunUtil.cfg"
-hash = "6d8a95850f231054c7b93ed0fe783e5582ec26f3aeb4405c8b1e784e24778e08"
+hash = "7471dc4912d0830df9575944637319cd611c2cb76099fb0cac8bbdfee3c5188a"
 
 [[files]]
 file = "config/iChunUtil_KeyBinds.cfg"
@@ -9934,7 +9974,7 @@ hash = "cee0e209f2baa4f42d94e622691754b2171975b1099e111222f0bd31e30a6a32"
 
 [[files]]
 file = "config/modpackversionchecker.cfg"
-hash = "40b5ea5a4427da43e242ec838d4eebcba940d51021150bf97b817a473986897f"
+hash = "8af73de0ac10681e8a556d5c915ae53ee6f157ef145102a4b110deeb7dd2851b"
 
 [[files]]
 file = "config/modularui.cfg"
@@ -10074,7 +10114,7 @@ hash = "e02d356177d3acc2f5d56b49139faf3553e85734bb7cbc2b7e4d58f543714306"
 
 [[files]]
 file = "config/shaders.properties"
-hash = "ebf176100ebe492e0077e96606f229eb718333a09a46439c4dff308bb9a84517"
+hash = "bf16c59f69c4bec88ee8cbef73157c86addc14bc9d356450b38a3781fc7d5c13"
 
 [[files]]
 file = "config/shadersfixer/mixins.cfg"
@@ -10110,7 +10150,7 @@ hash = "e5e3f6dfb7deebbe932f03735a407fa87e967c85bf92dcaa23371f0a4e039719"
 
 [[files]]
 file = "config/splash.properties"
-hash = "653361d54a08b5aec4ae6dc500d993634ffc14422b2ea621224326358d253e8b"
+hash = "8e03daeb83a0fe6a5d777ec6bb8db629fcb2e791d507cd86fe2076aa12ac9fc2"
 
 [[files]]
 file = "config/structurelib.cfg"
@@ -10142,15 +10182,15 @@ hash = "3eccabc9f23be45ef526c68bd0424495a0f67b6ae403ebcf5cbaca7bd3b1b7fc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/cs_CZ.lang"
-hash = "541dfc21f189c777805b304dbb4442377add875e241dfd27b26ada52dd2cea91"
+hash = "8ae44877a057eae58f8b283dcb4134d4fc695938e8e5614cdd4eaf4d1c0df980"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/da_DK.lang"
-hash = "e1bfabc1b9377d403c3b24b538e2ccbe256c0f200c370b7d70484a1be0f7b4cc"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/de_DE.lang"
-hash = "4a3d8b82e3f436304293458a09f7e4882d2455d2a542cf95a69e1c84dee4eb37"
+hash = "b5593419087ac0c579556a0eaa95269ca2e6fbb96d511963119118f40f4061e3"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/el_GR.lang"
@@ -10158,11 +10198,11 @@ hash = "3eccabc9f23be45ef526c68bd0424495a0f67b6ae403ebcf5cbaca7bd3b1b7fc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/en_US.lang"
-hash = "92f01e2f62855f4effecdf87f7fbcbcc23f4839a21fdd638318b3c6722f8d980"
+hash = "b463de62db2835afe4b5b53e02e2b8ea42812ee0af14545823a00abbcdb4e6db"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/es_ES.lang"
-hash = "1e6300701130fb8c875eb6ca445dde6ced225b7d6c0346ed9d53409d6d0b91b4"
+hash = "0cb924669bc5752429e3616201b7a2e6ae7a5d0e37f3d8c8cb89743bb2bd8604"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/es_US.lang"
@@ -10170,11 +10210,11 @@ hash = "03047126c77bc06af447a6dfaef66bab91c21b9f998bf08fc2acdf76826ee6b8"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/fi_FI.lang"
-hash = "e1bfabc1b9377d403c3b24b538e2ccbe256c0f200c370b7d70484a1be0f7b4cc"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/fr_FR.lang"
-hash = "714cc8eb7fc5338e3753a858e96f60fd072c19267457d315464ab48867716084"
+hash = "ad452d6e9290f8e746de2b6fbab77ecc2e74b1f303f557ea185986e03bf117dc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/he_IL.lang"
@@ -10186,27 +10226,27 @@ hash = "3eccabc9f23be45ef526c68bd0424495a0f67b6ae403ebcf5cbaca7bd3b1b7fc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/it_IT.lang"
-hash = "505b7f44875435597ef235f6630ff532ff0b75ce6e59699f8bb1e2cd7278cf13"
+hash = "c3aa2c13212a1b6a4d57b06709bf816fa86052034191255c3083978d70065b10"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/ja_JP.lang"
-hash = "e1bfabc1b9377d403c3b24b538e2ccbe256c0f200c370b7d70484a1be0f7b4cc"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/ko_KR.lang"
-hash = "e1bfabc1b9377d403c3b24b538e2ccbe256c0f200c370b7d70484a1be0f7b4cc"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/nl_NL.lang"
-hash = "e1bfabc1b9377d403c3b24b538e2ccbe256c0f200c370b7d70484a1be0f7b4cc"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/no_NO.lang"
-hash = "e1bfabc1b9377d403c3b24b538e2ccbe256c0f200c370b7d70484a1be0f7b4cc"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/pl_PL.lang"
-hash = "62bfcede9c8fe99eaafd992f2e1de198eb497df83b9bfc1f7af5de131205ffe4"
+hash = "217a4f1d86b2e41c8ae4391908ac963c4ce526766f5ea83c13d1b5cc6fbb5b5f"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/pt_BR.lang"
@@ -10214,15 +10254,15 @@ hash = "3eccabc9f23be45ef526c68bd0424495a0f67b6ae403ebcf5cbaca7bd3b1b7fc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/pt_PT.lang"
-hash = "379f2fd9109e6490acb2a5ddc9cc34ec473909e0e2a9f51b3ad324d48b0cd4ac"
+hash = "3e8cd988f97c9d9eb5f2883823bc28423792a10ed94c34dc1c099e88ed8c066a"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/ro_RO.lang"
-hash = "15caeec09ace4384fbaa83019198bd893e1ae894247cbb3fa124575b239a28ad"
+hash = "a917be996fb9018c8f9bdace9d581335a0c78f504a8c83c899a3843bffe50b9f"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/ru_RU.lang"
-hash = "3667f8a3a96b1de94d69b96b1c01ae8fbe4f12e68d0bcb4633c335929a90d26e"
+hash = "c22df7ee54812d2fc4e15d30a39769f61af19dac1fe7608439634bafb5f4e16a"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/sh_HR.lang"
@@ -10230,7 +10270,7 @@ hash = "b6ed45b56b369455561b18055e5e1a111db808b5dccf127b099b957e6987b50b"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/sk_SK.lang"
-hash = "a21020f4ff7138c0c17830047c32abe86d16daa57b96f93013281b6ba7c6f9e9"
+hash = "aca88f566fc0be5cc8f691f7dee71763a02c128bdeee6fe70b7dd70fc8845b38"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/sr_SP.lang"
@@ -10238,27 +10278,27 @@ hash = "b6ed45b56b369455561b18055e5e1a111db808b5dccf127b099b957e6987b50b"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/sv_SE.lang"
-hash = "e1bfabc1b9377d403c3b24b538e2ccbe256c0f200c370b7d70484a1be0f7b4cc"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/tr_TR.lang"
-hash = "3d7dde393f5bb59dc1ae226179a68ae054e0aa37f8c11c46322b011b6edc46a8"
+hash = "ee20cb714c1325b332f5b3dc788b089dbb9b98166ce0363f999abcd9348e8318"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/uk_UA.lang"
-hash = "726222ce60646d98aa8ce9a3972c501be6b95c6c6f92df9e350f32a2c7d2d342"
+hash = "67650053a76ea369eddf6eed452af19c30ef890c6545e918b161a0569fb84dae"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/vi_VN.lang"
-hash = "771ede56dc1177492119153bf2fe94f6bf183d3ce3332d4c5344457fa0c9e7e1"
+hash = "715253b342c31dccea722fd9f0dc5ac197634144cf2de98550cff0943b0bc4bc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/zh_CN.lang"
-hash = "2afbb5a3f2d5dcb180641e46e96fa0ce609c4f1c813e792af5a9ad409f862a91"
+hash = "155bd231d5d22663e4a93665c49c9413c6a3ffca452f6ce73570f5cd3f94d3ea"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/zh_TW.lang"
-hash = "e1bfabc1b9377d403c3b24b538e2ccbe256c0f200c370b7d70484a1be0f7b4cc"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/sounds.json"
@@ -10610,91 +10650,91 @@ hash = "f9da5f5fd79482d86950ce4e8a9d5397c52caddae5a03d0daa7b5481bdc9b43a"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/cs_CZ.lang"
-hash = "1d7ac66cbd1974eb7c82ab4ae3e917d97afd9007db2b54434e5b534aa272d7c3"
+hash = "e8736173385a21312885bb0bed79b5cc2f872a022df0355a799034c45f90eb95"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/da_DK.lang"
-hash = "1d7ac66cbd1974eb7c82ab4ae3e917d97afd9007db2b54434e5b534aa272d7c3"
+hash = "e8736173385a21312885bb0bed79b5cc2f872a022df0355a799034c45f90eb95"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/de_DE.lang"
-hash = "641c88fa7157edc6e7f580f60ced28f9e1730c171e160a3b76d9f0f3285f5a2a"
+hash = "677a683841675d6ecdd03d28445d033f5e4d92ede80886f2d8dcac828fcff0c5"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/es_ES.lang"
-hash = "4044babcae13d36078795f2736fb659be252635c08519ae8532a18432e7e363f"
+hash = "d2668cc0ced3235ceea4c14f862cef57459b8125a7bc4c4ab37ad98e22436124"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/fi_FI.lang"
-hash = "1d7ac66cbd1974eb7c82ab4ae3e917d97afd9007db2b54434e5b534aa272d7c3"
+hash = "e8736173385a21312885bb0bed79b5cc2f872a022df0355a799034c45f90eb95"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/fr_FR.lang"
-hash = "f4db62cede4f735282eb8b4fff5693a2302b690fffdb4d3237bf126abe119629"
+hash = "d017909e191ee9d8fc82c22dc13213ad37245bbc3f91475b584cf61f7f035915"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/it_IT.lang"
-hash = "7f93c6fd64d22d596b8ba652a40b86d6024264406ffed021777f86bc2295ca1d"
+hash = "b19346a2bd48f0512d23118793e5de92e2661cbbaacc625d02be8cd015902663"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/ja_JP.lang"
-hash = "997b8b302cb85c8f4912543670d17d878c600405d87bdb629c4a5e595387d3ab"
+hash = "5d679016eece7ff479a5fbe867f7cde8ba26edee2ab2f864762f6f90005e3b9f"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/ko_KR.lang"
-hash = "1d7ac66cbd1974eb7c82ab4ae3e917d97afd9007db2b54434e5b534aa272d7c3"
+hash = "e8736173385a21312885bb0bed79b5cc2f872a022df0355a799034c45f90eb95"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/nl_NL.lang"
-hash = "1d7ac66cbd1974eb7c82ab4ae3e917d97afd9007db2b54434e5b534aa272d7c3"
+hash = "e8736173385a21312885bb0bed79b5cc2f872a022df0355a799034c45f90eb95"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/no_NO.lang"
-hash = "1d7ac66cbd1974eb7c82ab4ae3e917d97afd9007db2b54434e5b534aa272d7c3"
+hash = "e8736173385a21312885bb0bed79b5cc2f872a022df0355a799034c45f90eb95"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/pl_PL.lang"
-hash = "9e81d2b82a035cb4c2ead8690ad9754531805475976251307b7f1b1a11f534a1"
+hash = "b99b7a50ca15a52a1035f5ae6b80a3e1d79786ab96b1987b980b04eaa0ab75ed"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/pt_PT.lang"
-hash = "1d7ac66cbd1974eb7c82ab4ae3e917d97afd9007db2b54434e5b534aa272d7c3"
+hash = "e8736173385a21312885bb0bed79b5cc2f872a022df0355a799034c45f90eb95"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/ro_RO.lang"
-hash = "ec038135557183177b572fb39e25b94108965c6d3d8e45115426f86ff8a52ebb"
+hash = "bdd1a43a246a62819ac273f2245b8e005ace9a73728681cde19c7e66aeaebaa9"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/ru_RU.lang"
-hash = "d45549618f76949210e891f5f13b1d4fae0cbd89552601f36eb8a1f10a77631c"
+hash = "7ecae9c2fa652cdfed6e230edf0a8e862c94eea3179e527471e53b5b45a2d2ae"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/sk_SK.lang"
-hash = "1d7ac66cbd1974eb7c82ab4ae3e917d97afd9007db2b54434e5b534aa272d7c3"
+hash = "e8736173385a21312885bb0bed79b5cc2f872a022df0355a799034c45f90eb95"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/sv_SE.lang"
-hash = "1d7ac66cbd1974eb7c82ab4ae3e917d97afd9007db2b54434e5b534aa272d7c3"
+hash = "e8736173385a21312885bb0bed79b5cc2f872a022df0355a799034c45f90eb95"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/tr_TR.lang"
-hash = "1d7ac66cbd1974eb7c82ab4ae3e917d97afd9007db2b54434e5b534aa272d7c3"
+hash = "e8736173385a21312885bb0bed79b5cc2f872a022df0355a799034c45f90eb95"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/uk_UA.lang"
-hash = "56b247d5fedc3eb8f380943d0b22f36ea6b444503d3d4cc41deef113f39428bf"
+hash = "80c577ea4407579100094d5142fd659b28bb654d349c8124701a47eaef8b865d"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/vi_VN.lang"
-hash = "1d7ac66cbd1974eb7c82ab4ae3e917d97afd9007db2b54434e5b534aa272d7c3"
+hash = "e8736173385a21312885bb0bed79b5cc2f872a022df0355a799034c45f90eb95"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/zh_CN.lang"
-hash = "3fde8528c8b836f5a61c7e66b277a9d95d1efe934513115dc7a6d7f423572b1f"
+hash = "f49f1d4275b236a50c09302428358c55d26156ceed286e0de59ea9a44d5facb5"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/zh_TW.lang"
-hash = "1d7ac66cbd1974eb7c82ab4ae3e917d97afd9007db2b54434e5b534aa272d7c3"
+hash = "e8736173385a21312885bb0bed79b5cc2f872a022df0355a799034c45f90eb95"
 
 [[files]]
 file = "config/txloader/forceload/minecraft/textures/gui/container/stonecutter.png"
@@ -11162,11 +11202,6 @@ hash = "ebe74408fcd59181350f603b6733b42788a3f1ca36120ca5dbc9767d7cbe3a7f"
 metafile = true
 
 [[files]]
-file = "mods/chromatictooltips.pw.toml"
-hash = "1556f519ce7d05a0d94e6a0ec2e1aa050983412ad4cecd6179cd38d620e67010"
-metafile = true
-
-[[files]]
 file = "mods/chunkapi.pw.toml"
 hash = "f2fbf28f747320a147de3411fe09d116ff2779c23cb86ccb48f89e85eff561d3"
 metafile = true
@@ -11413,7 +11448,7 @@ metafile = true
 
 [[files]]
 file = "mods/hbm-s-nuclear-tech-git.pw.toml"
-hash = "1d3ef0578386850a9bde3b7723fe1dfb51e8894db0e0f0f9cc4cf30596614965"
+hash = "ec1680c528ee1f72e154340fcb4160847e43a6443c826aaf37ff62094515f1f5"
 metafile = true
 
 [[files]]
@@ -11962,7 +11997,7 @@ hash = "46ae5dc4a54d42262bae12bc4337a405904d798331ebd4ce41858be893d9858d"
 
 [[files]]
 file = "serverutilities/serverutilities.cfg"
-hash = "5756606f52d535bdc22ebb18cac4b8b7432f541647dcc986dd7073e665861118"
+hash = "ff24158c2723571a82a4d35235b4b3033df6f27780eb557ec8cd7930538e2902"
 
 [[files]]
 file = "start.bat"

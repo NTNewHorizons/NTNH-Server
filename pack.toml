@@ -1,13 +1,13 @@
 name = "Nuclear Tech: New Horizons"
 author = "Bufka2011"
-version = "2.15.3"
+version = "2.16.0"
 description = "A big progressive questing modpack for Minecraft 1.7.10 balanced around the NTM"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "7e85a3a5515f5d08a9a9eb30ee499eef0c95a92f93a9cd63e75844e127f98587"
+hash = "37aee0f36efe2c8ca3443ace8953da176c4b3883bd5b365f972b78190dfdfd35"
 
 [versions]
 forge = "10.13.4.1614"
