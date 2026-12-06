@@ -430,35 +430,35 @@ hash = "9c0cb9c6a71541205c244a2460965ca9375309556f905fd2b28a9a4276b764a4"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/af_ZA.txt"
-hash = "cd7629ef7e439428b25d077c2f15c55de5d671998575b7532cd306e57e24dc44"
+hash = "927856ef489361b629ad002f5c440d62cec223b262649547a31cad6a4f909b91"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/ar_SA.txt"
-hash = "cd7629ef7e439428b25d077c2f15c55de5d671998575b7532cd306e57e24dc44"
+hash = "927856ef489361b629ad002f5c440d62cec223b262649547a31cad6a4f909b91"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/ca_ES.txt"
-hash = "cd7629ef7e439428b25d077c2f15c55de5d671998575b7532cd306e57e24dc44"
+hash = "927856ef489361b629ad002f5c440d62cec223b262649547a31cad6a4f909b91"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/cs_CZ.txt"
-hash = "687cfc31134edc669bd0ef3d00738153d33d460a33b8e5fe166949f2811058f9"
+hash = "4dd57dfaf823b176b76c316860c6697129005621992f95e897354f41975f4e8e"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/da_DK.txt"
-hash = "17be79e842dab6c7b0a1ac40007f617a85d2a7c1bad9d088ce5add3b336fe667"
+hash = "4a9203a1e0a9af730c90f58effe8b56fb99db6305b2befdeea168c40804e41c1"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/de_DE.txt"
-hash = "23ad0a7b4873ba0a40d110e18d21f5a75c1999bacfe6e90ecbb431353a77e231"
+hash = "d813a6b2b6e9d5417e92f40087788598cf43432cc1473fea2fc467f6cc37be69"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/el_GR.txt"
-hash = "cd7629ef7e439428b25d077c2f15c55de5d671998575b7532cd306e57e24dc44"
+hash = "927856ef489361b629ad002f5c440d62cec223b262649547a31cad6a4f909b91"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/en_US.txt"
-hash = "17be79e842dab6c7b0a1ac40007f617a85d2a7c1bad9d088ce5add3b336fe667"
+hash = "4a9203a1e0a9af730c90f58effe8b56fb99db6305b2befdeea168c40804e41c1"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/es_ES.txt"
@@ -466,87 +466,87 @@ hash = "abd385f48df9884c8436033515529b50e72a6d972bf29af6afabb0eafba281dc"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/fi_FI.txt"
-hash = "17be79e842dab6c7b0a1ac40007f617a85d2a7c1bad9d088ce5add3b336fe667"
+hash = "4a9203a1e0a9af730c90f58effe8b56fb99db6305b2befdeea168c40804e41c1"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/fr_FR.txt"
-hash = "35abd2f33229d666003ac6734917886b4930076d56f2a1c7d0446c7ecd498240"
+hash = "85c0dc2a5e4fbd7bc252b3533e0d4817d5ee757d88412f6ae55c0131278996fe"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/he_IL.txt"
-hash = "cd7629ef7e439428b25d077c2f15c55de5d671998575b7532cd306e57e24dc44"
+hash = "927856ef489361b629ad002f5c440d62cec223b262649547a31cad6a4f909b91"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/hu_HU.txt"
-hash = "cd7629ef7e439428b25d077c2f15c55de5d671998575b7532cd306e57e24dc44"
+hash = "927856ef489361b629ad002f5c440d62cec223b262649547a31cad6a4f909b91"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/it_IT.txt"
-hash = "d06727e285f5a0314ffdcdb1f15092f6ee6320231ba8c69420be20d6eca05efe"
+hash = "e9eb4265771cec72cc1209e7dc7320a18e975acf95a42d1028c481f299841e12"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/ja_JP.txt"
-hash = "17be79e842dab6c7b0a1ac40007f617a85d2a7c1bad9d088ce5add3b336fe667"
+hash = "4a9203a1e0a9af730c90f58effe8b56fb99db6305b2befdeea168c40804e41c1"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/ko_KR.txt"
-hash = "17be79e842dab6c7b0a1ac40007f617a85d2a7c1bad9d088ce5add3b336fe667"
+hash = "4a9203a1e0a9af730c90f58effe8b56fb99db6305b2befdeea168c40804e41c1"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/nl_NL.txt"
-hash = "17be79e842dab6c7b0a1ac40007f617a85d2a7c1bad9d088ce5add3b336fe667"
+hash = "4a9203a1e0a9af730c90f58effe8b56fb99db6305b2befdeea168c40804e41c1"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/no_NO.txt"
-hash = "17be79e842dab6c7b0a1ac40007f617a85d2a7c1bad9d088ce5add3b336fe667"
+hash = "4a9203a1e0a9af730c90f58effe8b56fb99db6305b2befdeea168c40804e41c1"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/pl_PL.txt"
-hash = "13379e97e3ad94d44d76b56e77aa210a1e9249617b41eefd215ec60f674e34ec"
+hash = "66ee33c772b6b5ee416a577f0f7da71ac8709a0e0f12b1c3aa23f4f518d52ea3"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/pt_BR.txt"
-hash = "cd7629ef7e439428b25d077c2f15c55de5d671998575b7532cd306e57e24dc44"
+hash = "927856ef489361b629ad002f5c440d62cec223b262649547a31cad6a4f909b91"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/pt_PT.txt"
-hash = "1eff75b6541745e20ed16956ac265af65d134f1627b63c148a89097153ea0722"
+hash = "15494b76005a092f63166824437119f45e486d99ce27bd2c1d9163df868174b6"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/ro_RO.txt"
-hash = "74d1970008f9f67bd5a86d33f87e33eb057c1e0c035e396e95f57f21c722cea9"
+hash = "215cdc5f4b716ceedcc2d914093499861ef59ad5e23b7a5cac1c8e377da720b4"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/ru_RU.txt"
-hash = "360b3ece138ceda848633447cea828a944b06a79cf815326f6343a23cb9e15f4"
+hash = "325b0ece42e0cba592ef5cedec5a8a86b9bbb56999c4f0df601d5dc6de670c72"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/sh_HR.txt"
-hash = "cd7629ef7e439428b25d077c2f15c55de5d671998575b7532cd306e57e24dc44"
+hash = "927856ef489361b629ad002f5c440d62cec223b262649547a31cad6a4f909b91"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/sk_SK.txt"
-hash = "17be79e842dab6c7b0a1ac40007f617a85d2a7c1bad9d088ce5add3b336fe667"
+hash = "4a9203a1e0a9af730c90f58effe8b56fb99db6305b2befdeea168c40804e41c1"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/sr_SP.txt"
-hash = "cd7629ef7e439428b25d077c2f15c55de5d671998575b7532cd306e57e24dc44"
+hash = "927856ef489361b629ad002f5c440d62cec223b262649547a31cad6a4f909b91"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/sv_SE.txt"
-hash = "17be79e842dab6c7b0a1ac40007f617a85d2a7c1bad9d088ce5add3b336fe667"
+hash = "4a9203a1e0a9af730c90f58effe8b56fb99db6305b2befdeea168c40804e41c1"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/tr_TR.txt"
-hash = "442605e5438d88808e738be7dd23cd3ca369aefbef3efe1f640068f9a95fa425"
+hash = "b023d2a494bc5ab45be2129c43f173f88d926c06af517dc016d3b5808a0f887f"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/uk_UA.txt"
-hash = "a51be886bda9e7e4a506ae7b1b9b0c52b051b32a3fe0ce3b1c45fc07f2d731af"
+hash = "3efe73ed11b811e62b69eb647011c67d222ec19787158eb41f902be375b8ae7a"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/vi_VN.txt"
-hash = "7a978af874255e2fbdbcd2a8d78e8d989a272238357514e127dce97c2451b256"
+hash = "9b9f51b7cc8e09664cb33605313abfa62099842b5230bee2589049ce173524d8"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/zh_CN.txt"
@@ -554,7 +554,7 @@ hash = "a8d6c07e90058aaed265262b8174dc09bd2bfccc7c3d8840109ebe8dce4324d5"
 
 [[files]]
 file = "config/Betterloadingscreen/tips/zh_TW.txt"
-hash = "17be79e842dab6c7b0a1ac40007f617a85d2a7c1bad9d088ce5add3b336fe667"
+hash = "4a9203a1e0a9af730c90f58effe8b56fb99db6305b2befdeea168c40804e41c1"
 
 [[files]]
 file = "config/BiblioCraft.cfg"
@@ -1094,7 +1094,7 @@ hash = "6b293a198c7334ed560eacb63b880204bcf60d9b2b58fd355151a0be1bd6a637"
 
 [[files]]
 file = "config/ShaderFixerConfig.cfg"
-hash = "b12f40a469e7e4e0a3048769f0fae58c37a3ce47a1299095b38f94ad00bd3493"
+hash = "e950c6e5c85b9241b697f5db3487be7e11653471ea34e8bd8da5cd8a3b39e929"
 
 [[files]]
 file = "config/SlimeKnights/Mantle.cfg"
@@ -1478,7 +1478,7 @@ hash = "fcd0f9aca1655912fe4981a5b0fb8d8f290cf11e68270b686fe7ab0efed21b4c"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests.json"
-hash = "15d2b6bc435dbd69ad5269738b2e8b3b473d4c4b6a955a46495a7aff286052a8"
+hash = "cbd1decf78c0c84038e658518284ef46e28e60361651019d6f7c3e3d04708943"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/AdvancedLogistic-vNAB2bS7S9uSc1gAlAccnA==/AUTOCALAutomatic-t2HnBelkRiKkjGv9JoKjLw==.json"
@@ -2878,7 +2878,7 @@ hash = "f48fa17c9e84298de615e239dc74b0e725b294ecefa65ac71356dbf443e16edf"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/BuildingandDecor-7-1bBIkKRc6xhh5bwIGsjg==/Schematica-VyF-RUbsSuS8J2hbI5CIkw==.json"
-hash = "6be36987f5564cf6d51f29f0e7fa49d6ff7b7435d98b745b3e2650870fe05bf8"
+hash = "d53c376cfc033bb9fc1b57357f2bf8c892218e9dab471dd5f4068a6ee592641e"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/BuildingandDecor-7-1bBIkKRc6xhh5bwIGsjg==/SignPictures-wAu-q390TlKihyp-bEI2lw==.json"
@@ -6774,7 +6774,7 @@ hash = "fd98c781ce7cdab9f4b93c8055c4ffd174da6a6b8fc2212483a67ba12e4d9579"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/BuildingandDecor-7-1bBIkKRc6xhh5bwIGsjg==/Schematica-VyF-RUbsSuS8J2hbI5CIkw==.json"
-hash = "b03ef96d9e11238a3af17e8d42f6cf71b91f197db4f6065ada96d78e1a224154"
+hash = "c34e5caace847203df6bcfd086135e4de1bc391d0add8c9cb56f95137c248148"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/BuildingandDecor-7-1bBIkKRc6xhh5bwIGsjg==/SignPictures-wAu-q390TlKihyp-bEI2lw==.json"
@@ -9294,7 +9294,7 @@ hash = "25aafed3bd5a1648d722f5697b017a38d9a4ec03072e80e78e1d8edcfefee756"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/template.lang"
-hash = "eb9a2064c4c2db35af62852596c1886acfe6477d8a2eff7638de1d70cd56c2dd"
+hash = "b463de62db2835afe4b5b53e02e2b8ea42812ee0af14545823a00abbcdb4e6db"
 
 [[files]]
 file = "config/betterquesting/questbook.cfg"
@@ -10086,7 +10086,7 @@ hash = "4cf7b4285375f8f231b9885cecf2e5d9c2430d9cdec5b866299652608c7899ed"
 
 [[files]]
 file = "config/shaderfixer/ShaderFixerConfig.cfg"
-hash = "1fe0d4574a369ab01304e4fcff80ec3d5cee908729a63d55f1b46dc2e6e6e9f0"
+hash = "834ec193775879fd0c34a553d4dc3622bf6d7449def1c065bb41b1058f3e5b58"
 
 [[files]]
 file = "config/shaderfixer/mixinsEarly_GENERAL.cfg"
@@ -10110,7 +10110,7 @@ hash = "bf16c59f69c4bec88ee8cbef73157c86addc14bc9d356450b38a3781fc7d5c13"
 
 [[files]]
 file = "config/shadersfixer/mixins.cfg"
-hash = "b2d1302d7722393e4c2edc5977cc0976dbf6afeb949568c11ccf1351b92f0e88"
+hash = "1faa12920c39771989c43832d069708fff9041e142399d2fb8ccbf95dae3e7c3"
 
 [[files]]
 file = "config/shadersfixer/mixinsEarly.cfg"
@@ -10162,135 +10162,135 @@ hash = "800f6e4bedb53aab77b52ccb68ffeac1e6596dcfc57e999dd4fd48e393a3b756"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/af_ZA.lang"
-hash = "c3f5bc633add90d05fa644a89c698e5db48c17fd3df78f886c9f6905593bc434"
+hash = "3eccabc9f23be45ef526c68bd0424495a0f67b6ae403ebcf5cbaca7bd3b1b7fc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/ar_SA.lang"
-hash = "c3f5bc633add90d05fa644a89c698e5db48c17fd3df78f886c9f6905593bc434"
+hash = "3eccabc9f23be45ef526c68bd0424495a0f67b6ae403ebcf5cbaca7bd3b1b7fc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/ca_ES.lang"
-hash = "c3f5bc633add90d05fa644a89c698e5db48c17fd3df78f886c9f6905593bc434"
+hash = "3eccabc9f23be45ef526c68bd0424495a0f67b6ae403ebcf5cbaca7bd3b1b7fc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/cs_CZ.lang"
-hash = "9cc05d1db8d6d706a4ce26cb666241b8aa66b7eb3cb934e0cba23187b3d042bb"
+hash = "8ae44877a057eae58f8b283dcb4134d4fc695938e8e5614cdd4eaf4d1c0df980"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/da_DK.lang"
-hash = "0a8a7c38b02a64ccecf134631ed515c6f6810d323f43679f190fef4326f74d9c"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/de_DE.lang"
-hash = "8e5e4a83856e6e7765cdecd8efba8219b64823bd36584380dab8aaacd92d8b8c"
+hash = "b5593419087ac0c579556a0eaa95269ca2e6fbb96d511963119118f40f4061e3"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/el_GR.lang"
-hash = "c3f5bc633add90d05fa644a89c698e5db48c17fd3df78f886c9f6905593bc434"
+hash = "3eccabc9f23be45ef526c68bd0424495a0f67b6ae403ebcf5cbaca7bd3b1b7fc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/en_US.lang"
-hash = "eb9a2064c4c2db35af62852596c1886acfe6477d8a2eff7638de1d70cd56c2dd"
+hash = "b463de62db2835afe4b5b53e02e2b8ea42812ee0af14545823a00abbcdb4e6db"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/es_ES.lang"
-hash = "488dbb95cefc762b78975b1a774abdee31d6d499a76f896bc227e241e96c5e5e"
+hash = "0cb924669bc5752429e3616201b7a2e6ae7a5d0e37f3d8c8cb89743bb2bd8604"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/es_US.lang"
-hash = "216c8080ffa30cf926ab8dff1aa03b1d61054706bdeb3396a07336559f5ee897"
+hash = "03047126c77bc06af447a6dfaef66bab91c21b9f998bf08fc2acdf76826ee6b8"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/fi_FI.lang"
-hash = "0a8a7c38b02a64ccecf134631ed515c6f6810d323f43679f190fef4326f74d9c"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/fr_FR.lang"
-hash = "132f7cf3bf0b38d27c8bf3745f732d86e9a9b03c64df8612ddb2a9c1ed4280da"
+hash = "ad452d6e9290f8e746de2b6fbab77ecc2e74b1f303f557ea185986e03bf117dc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/he_IL.lang"
-hash = "c3f5bc633add90d05fa644a89c698e5db48c17fd3df78f886c9f6905593bc434"
+hash = "3eccabc9f23be45ef526c68bd0424495a0f67b6ae403ebcf5cbaca7bd3b1b7fc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/hu_HU.lang"
-hash = "c3f5bc633add90d05fa644a89c698e5db48c17fd3df78f886c9f6905593bc434"
+hash = "3eccabc9f23be45ef526c68bd0424495a0f67b6ae403ebcf5cbaca7bd3b1b7fc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/it_IT.lang"
-hash = "4fcb883563d0c40a9207cf872606bd85c574ad4a7c8b252bc5b825b8df4e8204"
+hash = "c3aa2c13212a1b6a4d57b06709bf816fa86052034191255c3083978d70065b10"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/ja_JP.lang"
-hash = "0a8a7c38b02a64ccecf134631ed515c6f6810d323f43679f190fef4326f74d9c"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/ko_KR.lang"
-hash = "0a8a7c38b02a64ccecf134631ed515c6f6810d323f43679f190fef4326f74d9c"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/nl_NL.lang"
-hash = "0a8a7c38b02a64ccecf134631ed515c6f6810d323f43679f190fef4326f74d9c"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/no_NO.lang"
-hash = "0a8a7c38b02a64ccecf134631ed515c6f6810d323f43679f190fef4326f74d9c"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/pl_PL.lang"
-hash = "5d9c3afff802f1aaef751ee0fb7113ed346648a96b70d3ee173b93aa444cabd9"
+hash = "217a4f1d86b2e41c8ae4391908ac963c4ce526766f5ea83c13d1b5cc6fbb5b5f"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/pt_BR.lang"
-hash = "c3f5bc633add90d05fa644a89c698e5db48c17fd3df78f886c9f6905593bc434"
+hash = "3eccabc9f23be45ef526c68bd0424495a0f67b6ae403ebcf5cbaca7bd3b1b7fc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/pt_PT.lang"
-hash = "d975ff163c35714058c3421d591f192525a4c258ce367aad314fbcf3ab50599d"
+hash = "3e8cd988f97c9d9eb5f2883823bc28423792a10ed94c34dc1c099e88ed8c066a"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/ro_RO.lang"
-hash = "e5e5eae69fead26c2001ad116b40a0e430bcdb84eb3cfe4214b0b7acb50a9621"
+hash = "a917be996fb9018c8f9bdace9d581335a0c78f504a8c83c899a3843bffe50b9f"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/ru_RU.lang"
-hash = "607afe63f781802058dd7754106f238b40a12fe291c3753654d9abea4c4b36e1"
+hash = "c22df7ee54812d2fc4e15d30a39769f61af19dac1fe7608439634bafb5f4e16a"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/sh_HR.lang"
-hash = "a3e29ade6f90c94f1b4575862e398f9cdf045aea8b38c52341abd113a0cba3ad"
+hash = "b6ed45b56b369455561b18055e5e1a111db808b5dccf127b099b957e6987b50b"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/sk_SK.lang"
-hash = "d0724f77afe902a314b896dde3970804bb98ba7eb226064be660e4a6c4158f71"
+hash = "aca88f566fc0be5cc8f691f7dee71763a02c128bdeee6fe70b7dd70fc8845b38"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/sr_SP.lang"
-hash = "a3e29ade6f90c94f1b4575862e398f9cdf045aea8b38c52341abd113a0cba3ad"
+hash = "b6ed45b56b369455561b18055e5e1a111db808b5dccf127b099b957e6987b50b"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/sv_SE.lang"
-hash = "0a8a7c38b02a64ccecf134631ed515c6f6810d323f43679f190fef4326f74d9c"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/tr_TR.lang"
-hash = "88ee4f497c7806ff52beee8e28274990000655432207046e37ee854c95aa31ad"
+hash = "ee20cb714c1325b332f5b3dc788b089dbb9b98166ce0363f999abcd9348e8318"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/uk_UA.lang"
-hash = "ef0736aa6e3f64175b3422007fb49c558ffde8d44bc8bec0114057d5650509db"
+hash = "67650053a76ea369eddf6eed452af19c30ef890c6545e918b161a0569fb84dae"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/vi_VN.lang"
-hash = "df4fd2702ac1e9071f64061d3bf421864086015077c724b7ed4dbd87e1861c62"
+hash = "715253b342c31dccea722fd9f0dc5ac197634144cf2de98550cff0943b0bc4bc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/zh_CN.lang"
-hash = "63f7d1f639333b30566726393f55166da222eabae752460b9d26bcc353c8e5c9"
+hash = "155bd231d5d22663e4a93665c49c9413c6a3ffca452f6ce73570f5cd3f94d3ea"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/zh_TW.lang"
-hash = "0a8a7c38b02a64ccecf134631ed515c6f6810d323f43679f190fef4326f74d9c"
+hash = "9f28d8851db26a79c6ec4092cd2b75dd32d5aa8386ca70b29c9041784f1ba8a1"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/sounds.json"
@@ -10778,11 +10778,11 @@ hash = "8009a5612b80996ebab83214401cea07f5ed2b146562d202e10e34061e17bac1"
 
 [[files]]
 file = "docs/mod-credits.md"
-hash = "86a3a17e820d12ea8163b3e52d9687bf42a90bbbc1ce4e421166b1bcdfbe436e"
+hash = "57756f98589367637f7ea99ed7b1dbaed4b33e3971d1ebbda87faa1064d92ef2"
 
 [[files]]
 file = "docs/pack-audit.md"
-hash = "760a903f1bae63ff6bf89ad6fff3faa76805cf03e1f34629f47742e21e2186b2"
+hash = "d3574a7e97bce408d15ba6c95fd65b387b7960cac1f8e4b22ffc4ffcc2b0b909"
 
 [[files]]
 file = "falsepattern/com.github.GTNewHorizons-DataFixerUpper-J8-10.0.21-2-preshadow.jar"
