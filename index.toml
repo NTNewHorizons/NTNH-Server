@@ -30,7 +30,7 @@ hash = "ee77a2420c3685191d6a227fd2ed188890667a14d0b7159ac6f4a51bfbcef317"
 
 [[files]]
 file = "config/AppliedEnergistics2/CustomRecipes.cfg"
-hash = "26ff293847bef3a4c3b7aca3e77c5a7ba0033035d886fdea5a81619fe1985c43"
+hash = "a5e2a6a118de5c699cd1b6535735c39ae27cbbe71c2908603d3be7ddb5b72324"
 
 [[files]]
 file = "config/AppliedEnergistics2/Facades.cfg"
@@ -610,7 +610,7 @@ hash = "1769836ba0169445bd843708661cb4b2553f2e1dffc2d17e3eab4a3ffb046ea1"
 
 [[files]]
 file = "config/CustomOreGen/modules/custom/01_Overworld.xml"
-hash = "ba416d4026b0ae551999b46337d793d038a1f4221b075e7c0b995ee46057d596"
+hash = "7dc0f88e96f9cf8a59a6fc587aac7d311f9b892279748ac39b9ad4a6f56d81ad"
 
 [[files]]
 file = "config/CustomOreGen/modules/custom/02_Space_Moons.xml"
@@ -930,7 +930,7 @@ hash = "850258758153acae00ddaa9f621af2816828316b915f698b9df5da7cd0edfc26"
 
 [[files]]
 file = "config/NEI/informationpages.cfg"
-hash = "a4724ea8b5abf42a3b73cfdc60c80ab6a8909c7d9d3a6c80536b6b1aa9436cd2"
+hash = "8d33aa55fd5073a198f221a129ed8f92dd8c42458eba777dd2e1be6ccaf1a410"
 
 [[files]]
 file = "config/NEI/serialhandlers.cfg"
@@ -982,7 +982,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/ProjectRed.cfg"
-hash = "2c9da066acf95ef2d1180e63132e6f299fb80814b80298fe086f78fe1f4bbfcf"
+hash = "79263aacb8a047e01342b33585bf8ce33e959edef0d7364ce45861f74f0cbf3d"
 
 [[files]]
 file = "config/RTG/biomes/abyssalcraft.cfg"
@@ -1090,7 +1090,7 @@ hash = "e8ce1bdf9483c93fda5d397a35feaba9a95770f2a03580aa1d3a2a96017a88ac"
 
 [[files]]
 file = "config/ResourcePackOrganizer.cfg"
-hash = "9c96171279f78026b0cfb77f355d7d7b2c0603207e4f41f84bbbe7582a1e1d9a"
+hash = "a3157e941a0d4ecda6f7623c747ed26c980b54c31d86443788cc69d2e46f7c2b"
 
 [[files]]
 file = "config/Schematica.cfg"
@@ -5437,6 +5437,298 @@ file = "config/betterquesting/DefaultQuests/QuestLines/OpenComputers-7qWugdC9QfG
 hash = "bcb7bc6ddd83556b54ff883ddc6733317ffd082df49998dd5bd151ad03d8b0cf"
 
 [[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/AutoCraftingBenc-rQ5tEfRQfPc_vkjMDJryrg==.json"
+hash = "a097a67e74068cce3205ad5187609f633505ea3380c323864ba0e7ee4a7d81fd"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Backpacks-AnwbNOi8pzAB8DW_Il8l1Q==.json"
+hash = "38f581b8acea5f5191aa26f65cd4d3f72944b5d88e59c60036915b4260b066c6"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/BasicLogicGates-uuqH99lfyZzmpmlCnXt7wg==.json"
+hash = "d733a8e9a202f762cf65e3f505c94f4561d94748dc9dd610d653437f001b1963"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/BatteryBox--fXEJSb6bJMV64lH42s5HA==.json"
+hash = "740d42e0be42cd4b2bed2b5a198c8abf82d9f303c43e9228402d76a1573ce80b"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/BlockBreaker-XllP3UUJVNhtzWkItsGPmQ==.json"
+hash = "d05b73989ef8ef0b6c4a0dffb140e57b38bb5c4420c424c7eebc3fa3ddd43d52"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/BlockPlacerandFi-KGMKJcQv_7krund3yCLffA==.json"
+hash = "046c1694bae765ab1faa3c731a5313bd4c05baf21f386497e2014b9be2ab5a4c"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/BundledCable-lm2Fy2CeABCTbsfZ0fuKEA==.json"
+hash = "53a2c3f50b124566bc562a204f36e0af38d4536e3c3a84fdac04d9232ad409d7"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/BusGates-e65dq57iRJxIxG8FT_WZ0Q==.json"
+hash = "aad494f690bff6938ed83fcc27ac4d219551d02280df743e5f35afbd5e3fa41c"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/BusInputPaneland-QfBWOn_H8aYWtY1ZX9uthw==.json"
+hash = "623807dd5cb86873da455de11ad60dc005fa16e9f07b129adefa80ee46d311eb"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/CellGates-Y20fwI65TCBP6GLSq4F1jQ==.json"
+hash = "b61babcb80167046068bd0596592f7f3cea492cfee55ac6473a10e18f31f7520"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ChargingBench-Y-DDSXpypnWG3Ipj7B77dA==.json"
+hash = "7c988986e52ea71b665c8b06d22b334af8e028ee9aa91abea13a5283c784ccd4"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/CircuitComponent-g4fsziXI9HH9uhXXUX2_5w==.json"
+hash = "8530c6831b74fe3fe395be403bfa6d4334d3177786e161b09acfd54c128b35dd"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/CoilsandMotor-nbjQ7zpgTLr8-y5QLHdlEw==.json"
+hash = "5c6f0d2259702de9313f601cc253ff83cc17eb5ace8e10d8e511e24bd535ebac"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Comparator-1gjfyFaRvL32DBmykPQEog==.json"
+hash = "fbd46b7c1853402262112ea12f7d879e4b8639674e9a9937b595be2c7e631c0e"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ControlPanels-Ha6eEixJRntOW3RKhqXQ_Q==.json"
+hash = "3ce1b1a338235515410934a18f0566a2c7933cdd1cdcf9e9b837c31137172f0e"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/DeviatingLily-xPXpMYdBYP0p-riLB1SrPQ==.json"
+hash = "3eca5d6ba0a76e1b2992223fb467405c10b0362c980e609306fd909c8701f966"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/DrawPlate-7WklcU3FvtZM8MjxOpmGrA==.json"
+hash = "886845bcfeb50a90bb7a629e0da023606a6603318ba75fec8fff850111bf26c2"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ElectricScrewdri-p7nwejbg2yRspzLsTUYaNg==.json"
+hash = "a7fdc1fc5d168801ac57f137ba841e015c63edf376be1d9e5b2240d06803bdc1"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ElectroSilicon-yFiq836fx3FWY_6jGguciw==.json"
+hash = "c7a347043fee7708956ab6097ad8e9a8e94280ab92d0c4e1c61152b0e0955475"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Electrotine-l3qjkvjGPYmPfTWrBgFPMg==.json"
+hash = "8afd1740d92e51f5695045ae3cb3ffa582998eea45ad281271b27c159277f7ca"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ElectrotineGener-NrN4YqEB-IOoq5UVsbrbjw==.json"
+hash = "ddaa98970297274b79e810779d1e8e6a4f339f43a8c3d2790c63f1fd58064e0a"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/FrameMotorandAct-E5Ok6BJPvyYVJGRHuiNdiA==.json"
+hash = "eafb029f2039e3b216ee49ff1a4cd5206edfa9545900772afeeeb2590c419f0e"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/FramedWire-LdekfEvn7cMR_0N1oaeLsw==.json"
+hash = "c8b8c822fbc0a98a14c836e1c1b7a97fb6e18a3d459fd6cd7538c762502d0e27"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/GemArmor-XsN0jjMt-2Pg-BYeeuCFJw==.json"
+hash = "621309a0fc460f0fdb2a6dc9bd1c28a23197497b6c0011f1d7a9a39753685f48"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/GemSaws-0MTFk-G4Vj8BaH2CpozhVw==.json"
+hash = "95a8d107cb6fc9e54c6931f6c69ccae9a0779451db4df23ba6524297238f45c2"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/GemTools-SFmhVD1BIz64BQsxQUOEZg==.json"
+hash = "1c39aac0f9db397a441881d44fe9af0fae219c576df068f9889fdcf7fe4b870f"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/GemandMetalBlock-imnckUgY_xGgZDjLNrfOjQ==.json"
+hash = "0039f219a7fc54495878c4c409af2a6b7b501aaedf6e1d7b3e074992b7b8bbe5"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Gems-ldpwqtWeV7_RSwG6g_sPBg==.json"
+hash = "8afbd5a1143dca2ad9cbf06f8f26aad587d8ccaab7cde6afcb205cd12437674e"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ICGate-xAKq5IXd-xEUkVlgd-gBlg==.json"
+hash = "e94ec1cba8e29f624a45cf8bf18646e0d622997eb28165169fc308a652722a9c"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ICPrinter-bBkHoszBFALpSoINJ_aVXQ==.json"
+hash = "d0721e6fe6600b5cbe086e3cfe0bea36237a9be2ef77e392770d3fd66c91c5a5"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ICWorkbench-sVzPLde49-J0NzjJNDGQ9w==.json"
+hash = "00402100d1ae88145b272fbec1ac7693740a003dfc21e67e3fdbe667ef287ab9"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Illumar-nnNHltfNOYFmojy6daNdAQ==.json"
+hash = "fed92ec1840a638666dece6409d3adc710021d45234602f144b61a723cfcf39a"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/IllumarButtons-q8gNzlVn1NuHLWcdEifing==.json"
+hash = "07457ddaf6b42f6cce094c42a6070d41ee39ba66a6681aaf3fc646f6956f353e"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/InductiveFurnace-IMmvm41dJQz8N15r-b61_w==.json"
+hash = "867882334e49042dfb7f3f17d62395292c7019f3e41f53f307314a32698e23c1"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/InsulatedWire-3uQjNRON3zii5cYisAQeEw==.json"
+hash = "f674bfff4edd9ee5b0ae1bdbbc389d122878e34f31ebee9d991392ac6ec68c8f"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/InterfaceandRequ-B9tMuY2b5miKWqWELQwwAg==.json"
+hash = "3b3c7e19eee05232046d053d0be99e3f3c541b24dbcc2ddcb7d07e7bce16e014"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ItemBarrel-bPbTcHkxRB7DaAVqn5IMLg==.json"
+hash = "0d2e8d76cc253e159f0cd248adf9d3c369a15683cabb70dd442256922ecb6451"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ItemImporters-x0nH4fYa4Jx-TPNJf2Hryw==.json"
+hash = "c5bba90b94dc4cc6ded30e28433a00b8efc6714ba8d1a7823118c662921a0f0e"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ItemTransportPip-wqLAJ_bcunC0DPK5xFWQ7g==.json"
+hash = "90482a5f8918e155cce65c08b0ef3f76a3033dc49fa1dbd0e0b00e7fccdc5764"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Lamps-o5gooGMATIzpTtM4J3eFRg==.json"
+hash = "8db08cd019deed442f0a16a6c70d2c6d1c4a34fb857095a651091940f50590f9"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Lanterns-vXlgTtnGollAVgc_5vdSDA==.json"
+hash = "6f778a28724b05166c6a54495dc348f7839928451dab9e96c25e1865e5083506"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Latches-l8th1CGLGMxHgn8pZ-HoSg==.json"
+hash = "221acebe7e26235b71901737efc5b7556cec47e06dae6b964734a61bb4227cf1"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/LightFixtures-Wwf3tAib5h8DpMrL2zdq2g==.json"
+hash = "165047b9364be5f11db31b505c080088a3d2cb0e686447c95b05a79c2293ccae"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/LightandRainSens-3iNAWvQUS_qEbseVnSELNQ==.json"
+hash = "dc4104e489a91262a82664fe418d740b08adca9d3fc146abe77f708f6a0b7c68"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/LowLoadPowerLine-NvCk9bRWNn0gO_i56rj6Zg==.json"
+hash = "5d2cbc0273bb80453fbafd4116b087544bd64dcabaeba8db312ee35209221cbd"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/MicroblocksandSa-XGNs1ks4RpGd3UNPBCM9qw==.json"
+hash = "8331be7e1a44e28f152f05dc2b8ba078291f2b40ee30bcf47f587b2c4fba047a"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/MiniatureControl-CnbCNrepDK7OJLJR41ZoHQ==.json"
+hash = "e775097758b8e05cdc2f3e4304c42db4823fe3dba1eecebdfd9eb96cfe28d85f"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Multimeter-DSRHS_eIg8At15jNOq08QA==.json"
+hash = "bfbba30d2bcc1f271744dcbe3a900f46d30f09dd26a0df5face6c3c0b399167f"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/PressureTubes-MGaZdHc1X-e-Mc-GoxjB3A==.json"
+hash = "24d69959c5ebc3fa14bf6907afa9509e98305a656996bcdc14c34db6e8a750f1"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ProjectBench-uuluJUdFUMM_1Nbb2iqGZA==.json"
+hash = "9b17efff505c4ba771869ed8c10b2f5d7dcd9d4c796baf58a3c1be15f20203bb"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ProjectRed-Cne6LO66Yz4CsSZB3qmKfg==.json"
+hash = "76b6d580869415941e468b27cc5f7084cd80da7c11fdc78367520772e23404e2"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ProjectRedBatter-gerKw4Vvams8JY6CFoPy3w==.json"
+hash = "7cdfab115d552848589debc4eb6a918b1642485a07048a368cda29b3343d7c6d"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ProjectRedExplor-YFx4QNL9kzhtD7ltMNUEwA==.json"
+hash = "31ce56903474eec9c15270ee47b657b9631ab0cfa0e40fe59666e1d7158e07f0"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ProjectRedJetpac-fAbEqa8XSP92KLOFkYIdKw==.json"
+hash = "3602c2c332d9bee9868e309591d7b8cf932c724abe0e14e0c5bda6670078ead1"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ProjectRedSolarP-ky8YvodKZKBSR9TXQk_rEw==.json"
+hash = "4c2f4fa71ba03f68b6ebce7d9cd6a5c20df59eb17e759191c29fa772f8451a19"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/QuestLine.json"
+hash = "5df5d38df8a3686e886c96e89a5b1f3c30b854fa7a04621ff87997a73d8b8e10"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Randomizers-fHEnsMZpSLwa1_UlWeyCkw==.json"
+hash = "ed9422bdd78d846a07e3137a756d94aea00368ab8c163465d999e94806e00908"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/RedAlloy-cZegkieexk27MpRZraVdWA==.json"
+hash = "d5a074fb52400ab8226bcf1592e046b65537faaf08c7a1f1f18c085a1260950f"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/RedAlloyWire-rkhe286bWJzG6iMttrT1TA==.json"
+hash = "0d20c1bd8b9bd6bec2dfdc54f76212aeab7095aa1616f10057ba745d45f7f78e"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/RepeaterMultiple-11mHbp5jWuw_fFi3PRxa5Q==.json"
+hash = "7469108244a156489938c5be046323d4010c75d575828c5ffdf55ddae63f9a82"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/RoutedFirewallPi-KbkILT6ZMqeWXSLSP5TnoA==.json"
+hash = "5223d4f34369dc589da79b16d003d94ec685f6a07b0ca8c0e312907bcd6331b8"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/RoutedJunctionPi-0TXplMGRl9ejSxJVEApRzg==.json"
+hash = "266b8470b31d218f6f286c555328155181017057200df178d4c2229efe8adedb"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/RoutingChips-U394xvTSnSSEhUXgNxIT0g==.json"
+hash = "caad5346bc7848bf1fb16c3396e4642156ff24221c0ea5db585dfcd0f06c9f7d"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Screwdriver-SCDDng7KI55hesvLL8YBtA==.json"
+hash = "5d5d73caebb41ce7e65aabc8bbffe60f83ec025a8bf7d84d2a471f3709d0c11e"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Sickles-xu26eRqF1uyV-b1tVpwPTA==.json"
+hash = "553115c90fa9d6f8041f2df6f67c7ca6af86cbd0918e042e5bc506114874c538"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Silicon-FatPKofYgQsO2BS_kKzVhQ==.json"
+hash = "e8cfdc4d3d7eb4bfbe6d716744cb460f843ae49dd189b8e1d58cde25e6a1e2a4"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/SiliconChips-z3vg7lKTLrL7js6Olb6g9g==.json"
+hash = "8c737e0a2edf36fb167f2c53280bb0191febe43716b2170b15fa4d253c07fcf3"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/SprayPaint-KoT3w0SGyQT_aOSlj5lDvQ==.json"
+hash = "f59f84789644899028b1fc98a947086f86828870ec851057f6d553c966bbadd2"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/StateCellandSync-od4RQXIJfzz9cpxArBL9EQ==.json"
+hash = "7bc1168cfe35da1571375da08c8e04ea31164f92c2bd52265b999068f6c239ad"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Teleposer-wz3FcFRN6AHe71gpy0oA-A==.json"
+hash = "55d7b195dfff9825f137b7063f5789a235200296afa600db7d8e8c72658ba352"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/TimerSequenceran-8e8DsAPk7YGzgGtv-fBQng==.json"
+hash = "2ae548ee25dc3d07d9d0547ebd768e82b6e0aca0d35a598648ed4f97ade7a0ef"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Tin-aeIZHY68PInlzm8z6XlX7A==.json"
+hash = "b4b3bf63bcda7fe41eec6eb19689b37056f45908f97e96b6ecc0dc343e39d0bd"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/QuestLines/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/WoolGin-ZOQW7WpdiSrIeumATVovXQ==.json"
+hash = "0880a3c224e0913fba4c1227d383c159306181510b6e68d21111073e8f9794c4"
+
+[[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/TipsandTricks-MJP4MeAmSTm_Di0iRHoQuw==/ArmorModificatio-3J7vD46NQg6IMMDRALpT-A==.json"
 hash = "e928965cef572b4d1a6f0d0a2d9186c42ef183c3d51785050b57d3cda3727e86"
 
@@ -5518,7 +5810,7 @@ hash = "dd5e1efa89442a2567237e85bebeaee86972dc66ea28b1c45724e0dc32ffd1d4"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLinesOrder.txt"
-hash = "18cdd000d72b94a8a5787ae5e3d81097b593c7bdcde2a47ebb6cec9d28266dcf"
+hash = "b7ca9947d2bd85c21ad515eec9d3a1f25a18d4cb9050701968000ef52999e13f"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestSettings.json"
@@ -5618,7 +5910,7 @@ hash = "f4b35c9b6cd35bf741e40c9a0e9e5399f3931b2becfbeb877557c429580f7a91"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/AdvancedLogistic-vNAB2bS7S9uSc1gAlAccnA==/ProjectRedTransp-kSUWDMGtRGS_JuZiaPR4Jw==.json"
-hash = "d7731e6a7875c8cab30a919a0bd4579c85e8b616ba35eb814da6039036cc8f91"
+hash = "059c0824515d0f9b4e91691436ef063176916b871e2bb177c13fab70e1e2e287"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/AdvancedLogistic-vNAB2bS7S9uSc1gAlAccnA==/Rails-1o48G8SRTzWannGld4xy-Q==.json"
@@ -7254,7 +7546,7 @@ hash = "369a1b34ae74593e0cc16080bfef5ad02ba8fddcd72ccba0e824affb118eb362"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/OverworldOres-0gF8gPwCSDmOeGw5qV__ag==.json"
-hash = "cc92cf40f048f42143ae95e3507dd2b62f935085074ca899d9a1ba5b4053c5a1"
+hash = "18fa63ca6d04682931a522de873ae712552c24e2bc4dd8f987cabf1a6b1aeac3"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/LV1EarlyGame-AAAAAAAAAAAAAAAAAAAAAA==/PackingTape-RBJS7D2ATpq7GUingAewuQ==.json"
@@ -9257,6 +9549,294 @@ file = "config/betterquesting/DefaultQuests/Quests/OpenComputers-7qWugdC9QfGJ31N
 hash = "492cab01224f8b4b13da514fa7b23a3a32913ec46ea0020c13d03ddfb56de433"
 
 [[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/AutoCraftingBenc-rQ5tEfRQfPc_vkjMDJryrg==.json"
+hash = "637e1fe5c0925e009f281efc6a752a882bbdbc2888c07c4aff11953fdba99721"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Backpacks-AnwbNOi8pzAB8DW_Il8l1Q==.json"
+hash = "3c7ac5b3d1eac5b48c1873ea0e3bae37da72570032bf23913c6677b4c29cb7f7"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/BasicLogicGates-uuqH99lfyZzmpmlCnXt7wg==.json"
+hash = "18946a311f7ca1682ca6b87d35f379b76946d844085378e38de1901db3084514"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/BatteryBox--fXEJSb6bJMV64lH42s5HA==.json"
+hash = "b3dc24cf1f94206fbf75162b1b726097f88b21d046fe48b2244cb00f581556e7"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/BlockBreaker-XllP3UUJVNhtzWkItsGPmQ==.json"
+hash = "07b5d4760343f5e3422fdcbafa487cb684ad8a0b9e7788e02d6f7feadacba617"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/BlockPlacerandFi-KGMKJcQv_7krund3yCLffA==.json"
+hash = "bce42321f610f33bfdd35a6441bb0bac070023fc3459c82b4b7f75cce3db14fa"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/BundledCable-lm2Fy2CeABCTbsfZ0fuKEA==.json"
+hash = "0a5bbb69e028b7b01b5b5dd2d7af09bf5265b20cd40a74b9d2a826e5729de1b6"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/BusGates-e65dq57iRJxIxG8FT_WZ0Q==.json"
+hash = "e77498aa5dd0f745691e0dad3a085babc3c09e35ca846e29952f243734ef4b6d"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/BusInputPaneland-QfBWOn_H8aYWtY1ZX9uthw==.json"
+hash = "186d978e7171e79c565f9c45875412b33cde99a7c5c767caee840e4f5c5d3d88"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/CellGates-Y20fwI65TCBP6GLSq4F1jQ==.json"
+hash = "f66c93da271c0153c367877d9657ca21c03d76303c34de8fffe97e18940bbdb1"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ChargingBench-Y-DDSXpypnWG3Ipj7B77dA==.json"
+hash = "7b90bf8384eaee737e49fb93fa0d254fe1d88a9a33a1963e73b2caa2f2474720"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/CircuitComponent-g4fsziXI9HH9uhXXUX2_5w==.json"
+hash = "545593d497d8d4cd1d8fc880fd78ad0f3936bba6b3ba848f67ca45ef0512e561"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/CoilsandMotor-nbjQ7zpgTLr8-y5QLHdlEw==.json"
+hash = "993d3e6c50030581790253e7032d4b3d4ffd97db5194686a6b730fe423c62d85"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Comparator-1gjfyFaRvL32DBmykPQEog==.json"
+hash = "8d33ded9c6c39d22a525451c5724bdb0a3b42ce276edd044902dd5f01bba7afd"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ControlPanels-Ha6eEixJRntOW3RKhqXQ_Q==.json"
+hash = "80793038e48e22338c008997264964e875fb08eb8d0bb730b20fd5df68ba7393"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/DeviatingLily-xPXpMYdBYP0p-riLB1SrPQ==.json"
+hash = "ed0dcfd18cc34531c00c3206c91f4b0b04b0376bbd18173b0e970fe44c323a64"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/DrawPlate-7WklcU3FvtZM8MjxOpmGrA==.json"
+hash = "8658a2d2f6af025cb2977e337c09327e027d1c68cd77e78190f67fc3e2558f07"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ElectricScrewdri-p7nwejbg2yRspzLsTUYaNg==.json"
+hash = "33d8e9b5c844ac07517f87b2599998d470c112c2150f801ad59bc26c930bede4"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ElectroSilicon-yFiq836fx3FWY_6jGguciw==.json"
+hash = "1f998edf06da6027b0b29adb1f584ca25a1c68d6b1026ac2802e3681192376fd"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Electrotine-l3qjkvjGPYmPfTWrBgFPMg==.json"
+hash = "acbe2a0feced15753abadd3da462b1b7dfb0cc12ca63f6872957bfbf82ee39d7"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ElectrotineGener-NrN4YqEB-IOoq5UVsbrbjw==.json"
+hash = "463d2dd64f61c0e41be48246a8e603cc4f5e8e2ce7382218bcb434e7df5a48b9"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/FrameMotorandAct-E5Ok6BJPvyYVJGRHuiNdiA==.json"
+hash = "0971287472e17d3afcbdd30121e7fdcf94303e5fb39ba11456b29e16028e3204"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/FramedWire-LdekfEvn7cMR_0N1oaeLsw==.json"
+hash = "5fda63109489148d3ff18deb9a45098e4d0cdd9fbce4e9ff34a6072648e4e690"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/GemArmor-XsN0jjMt-2Pg-BYeeuCFJw==.json"
+hash = "0a50e0a1639c516411dc727c0f495b25f833ab340b0f6b9aedbce68ac3ab80c7"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/GemSaws-0MTFk-G4Vj8BaH2CpozhVw==.json"
+hash = "5737d878337f56a08dddaf89be1ab9c8e45994abdf14bc1279885c67773d2c5b"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/GemTools-SFmhVD1BIz64BQsxQUOEZg==.json"
+hash = "7b65a95f0066af8f0924c971081aec601a2da7912a7a21157bfc00fd8e9f4392"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/GemandMetalBlock-imnckUgY_xGgZDjLNrfOjQ==.json"
+hash = "54c906da153142855005ddbcef6a67153de665ea095f0b4a07fb4b8733e8cf41"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Gems-ldpwqtWeV7_RSwG6g_sPBg==.json"
+hash = "7f790bf28eedb3e17f25017922f58414e0f64320ebc715f7e57bb1c1520a5ed4"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ICGate-xAKq5IXd-xEUkVlgd-gBlg==.json"
+hash = "e2b0bed441223514787582bf329f4d35aee0290be01418f1a198d381994cc899"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ICPrinter-bBkHoszBFALpSoINJ_aVXQ==.json"
+hash = "c3b85f7fb73aa71a290667a184d6471e9b78de9526b9b7b802f37a9d086102e4"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ICWorkbench-sVzPLde49-J0NzjJNDGQ9w==.json"
+hash = "6661a78b2b53d58564ff2af52489607718fec119e0a5bbe8b8f3bbc85228659d"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Illumar-nnNHltfNOYFmojy6daNdAQ==.json"
+hash = "5daeaf1d5b89659abc27828ccb9eee10e96360234a1f73def297ee5fac70da5a"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/IllumarButtons-q8gNzlVn1NuHLWcdEifing==.json"
+hash = "727261f6626948732b889dc2ffb0832036dfff12a4bd46a77887d4970669708a"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/InductiveFurnace-IMmvm41dJQz8N15r-b61_w==.json"
+hash = "d7cdc596c6320d3776c1d45c23332534523db8d220bea3411bc836987ab37c28"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/InsulatedWire-3uQjNRON3zii5cYisAQeEw==.json"
+hash = "0de5f13d7dacc6dc47156d6ccc7df21754f67272b4804f5898065ef6ee20ea41"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/InterfaceandRequ-B9tMuY2b5miKWqWELQwwAg==.json"
+hash = "04a3ae85ba0463f19caf6f2491789f077435343ee12292d8668f78437d9f28ec"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ItemBarrel-bPbTcHkxRB7DaAVqn5IMLg==.json"
+hash = "2957808d4c0d2727b76bd0ffa276c28476afa8cbc76047bfe686aadd8bffc56d"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ItemImporters-x0nH4fYa4Jx-TPNJf2Hryw==.json"
+hash = "ef764046feccced3b0269814ed38e3eabb9db7afb867c62fb14bbe7ef73845f0"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ItemTransportPip-wqLAJ_bcunC0DPK5xFWQ7g==.json"
+hash = "9eb251a3d75cb3b77bfcc9f1dcdb31bbf8034c45ec1212c357c1a14d0c92c1c0"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Lamps-o5gooGMATIzpTtM4J3eFRg==.json"
+hash = "9e1e19ab034617f86ff1611424e7a930a0e4220b5befde5b2c19553dd11504ad"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Lanterns-vXlgTtnGollAVgc_5vdSDA==.json"
+hash = "2f1ef9f0a7e1222b32110c3bf4d9a9da03f68da927598aef61c6232291169241"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Latches-l8th1CGLGMxHgn8pZ-HoSg==.json"
+hash = "ed44c5c557e2bb98453f1ac8c5cfaa7f969a757bdbc43cac2a8a4413e5666007"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/LightFixtures-Wwf3tAib5h8DpMrL2zdq2g==.json"
+hash = "9e2c4cb8c4bd677dbb8720f528a5c72c15a6b02d6bcc5fc89e5dd99a4cb75ea7"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/LightandRainSens-3iNAWvQUS_qEbseVnSELNQ==.json"
+hash = "544a3322bb3415ecad2a1cc7a373aac6f6621c00658a73b126010d6219a62530"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/LowLoadPowerLine-NvCk9bRWNn0gO_i56rj6Zg==.json"
+hash = "3efd48da5a0e8dabd9257c753c4c217d7e1be8769b5328a1aefd1689163d4541"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/MicroblocksandSa-XGNs1ks4RpGd3UNPBCM9qw==.json"
+hash = "64a29336902022ffd085a78d550a97c2e451887d9fbb5f80c26f2723dca163e9"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/MiniatureControl-CnbCNrepDK7OJLJR41ZoHQ==.json"
+hash = "82677665f4e3248287bf33a986363d0b36aaa71ca19c19145f0db2ba4439d072"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Multimeter-DSRHS_eIg8At15jNOq08QA==.json"
+hash = "608c9efccdeea7ee2baa82f1d9e86e3aacab072be8e8db54d19dbc6cb47e17a0"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/PressureTubes-MGaZdHc1X-e-Mc-GoxjB3A==.json"
+hash = "f6c94bb1089c3d4ea58b6616c33d984920e555ff97f6bed4a909df024adf0861"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ProjectBench-uuluJUdFUMM_1Nbb2iqGZA==.json"
+hash = "c3f1edeb457f216e83b602b6f7db3a8edff043ef658e04695fa2ccf2a6590ee1"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ProjectRed-Cne6LO66Yz4CsSZB3qmKfg==.json"
+hash = "164acfe3ddfc59a8718d40e60faefea7f5bbc1d9567f708948557c769c0a4218"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ProjectRedBatter-gerKw4Vvams8JY6CFoPy3w==.json"
+hash = "a94390b2f8d3304ea7920d529f2362a97e566cb90184b54a7c0deb4b810007ce"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ProjectRedExplor-YFx4QNL9kzhtD7ltMNUEwA==.json"
+hash = "ed83e52547708498657cdb1374bd90bc5f2c227c5bb0ad30d636349c72036cd2"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ProjectRedJetpac-fAbEqa8XSP92KLOFkYIdKw==.json"
+hash = "3dc10546d2453c52ad45f5c8c003d425bb4bf795c4789e481069f46558f1a1ba"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/ProjectRedSolarP-ky8YvodKZKBSR9TXQk_rEw==.json"
+hash = "4c2493fc91b20adfd6c416cb81e19cbe85b8229f40d75eaf0a6759d187238052"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Randomizers-fHEnsMZpSLwa1_UlWeyCkw==.json"
+hash = "3b25d78d3f04f2adf4ef72b2102fb67aed2426fca87067df0f75599ed215f9bf"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/RedAlloy-cZegkieexk27MpRZraVdWA==.json"
+hash = "10755058e34656d1bdb23719b485a336f13754a6eff77033c4407e0347f42902"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/RedAlloyWire-rkhe286bWJzG6iMttrT1TA==.json"
+hash = "2ae2a6a0760855946ee46fb3a7ec8faa8a24fc8314c85911a76c1c1c250cf5de"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/RepeaterMultiple-11mHbp5jWuw_fFi3PRxa5Q==.json"
+hash = "0351b50faf807f9234f0ec1cef151d8bb1a5215540d35832d149ffb000d58632"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/RoutedFirewallPi-KbkILT6ZMqeWXSLSP5TnoA==.json"
+hash = "cd8c5530ce049fe00eb7d64b0e4724652c78303eacddc999fdc765e8e34194ff"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/RoutedJunctionPi-0TXplMGRl9ejSxJVEApRzg==.json"
+hash = "0fd4b11118866f9dcebca453d797219fc7b4b19a05be226396725c6a895970f6"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/RoutingChips-U394xvTSnSSEhUXgNxIT0g==.json"
+hash = "89046761897af7c29102aaa3843e2e3d58bbcc97aaad566f5d9f835a5d696fb0"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Screwdriver-SCDDng7KI55hesvLL8YBtA==.json"
+hash = "b3f7cf17bb26a252ba89da31865637b12ed73732669fd7f081ae5605d69e7072"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Sickles-xu26eRqF1uyV-b1tVpwPTA==.json"
+hash = "8474e51412cf8bc076b7ffe608e363c0453d1feaa73f9801dd594496d4e19a2d"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Silicon-FatPKofYgQsO2BS_kKzVhQ==.json"
+hash = "e4b5aab17557b784d13a6d01b9d56c2e575a8b021da5a8199984702d06aa68bd"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/SiliconChips-z3vg7lKTLrL7js6Olb6g9g==.json"
+hash = "d3fba1206b0259f291699a2b901dac5adfe986da9ce6f7d598a7afa9998226a4"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/SprayPaint-KoT3w0SGyQT_aOSlj5lDvQ==.json"
+hash = "5b314b42b77cc7f04f0ecd13de26d26da5fc18520019061aaaa5177844d05e95"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/StateCellandSync-od4RQXIJfzz9cpxArBL9EQ==.json"
+hash = "76e4e287ae077a9c0d6217cafc5351bc7b248d399ea19e6403798d0ca5a9bf12"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Teleposer-wz3FcFRN6AHe71gpy0oA-A==.json"
+hash = "94f242fafe255dde1e0c22a41c888cc701cc1cac50fab21d94ee88482aefa197"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/TimerSequenceran-8e8DsAPk7YGzgGtv-fBQng==.json"
+hash = "f38b09a241164149686068052dcaa54819cd375d7996f072d1fbdf5519028db5"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/Tin-aeIZHY68PInlzm8z6XlX7A==.json"
+hash = "c132dc72a9297595ce86f74ed9409b014520128ea741d01674d1feb84ae2da5d"
+
+[[files]]
+file = "config/betterquesting/DefaultQuests/Quests/ProjectRed-bCeoAcAlJxEmdqWB0R_xZg==/WoolGin-ZOQW7WpdiSrIeumATVovXQ==.json"
+hash = "76b12002d488c6070adc374732a8e015e7ae9bb5bd2989654bb17e556361ae1a"
+
+[[files]]
 file = "config/betterquesting/DefaultQuests/Quests/TipsandTricks-MJP4MeAmSTm_Di0iRHoQuw==/ControlsandKeybi-yxBwLqVCQy6wq28gPQ8WrA==.json"
 hash = "485de68a3cd1f63845f1895619451a016b53c1b2621dd91c1248241909b4df05"
 
@@ -9778,7 +10358,7 @@ hash = "e029979ab0ba20280268ca8b1e1d3110310f9914a03a9998d5f93b1cbec4935f"
 
 [[files]]
 file = "config/fastcraft.ini"
-hash = "3f204915400306efcb25c1497a43d4663ac78d48f9b4648fa1f9a4d37e0e8ddd"
+hash = "338de4fdd395f8e329b7c1c0cb82a893aa4ac3cabedae9cc5f1bc6dba413e5ce"
 
 [[files]]
 file = "config/fastleafdecay.cfg"
@@ -9898,7 +10478,7 @@ hash = "9e409c196f798e02de93e845c93539eb9d370f8cefbb0922671e2f42622ff2a0"
 
 [[files]]
 file = "config/hodgepodgeEarly.properties"
-hash = "a03eaad902af9132b2363620d1b282f27abdf523565222f5195113e710eeea76"
+hash = "e0779b3a03bcc1b10dd48c5a66027ad4c5226e32c3f02b9f723847a0efcb2748"
 
 [[files]]
 file = "config/hud.txt"
@@ -9906,7 +10486,7 @@ hash = "bad41f7ca164738ca048c5848b646fdb1c0b5ea3d2822b87e6b3b699dd073a10"
 
 [[files]]
 file = "config/iChunUtil.cfg"
-hash = "7471dc4912d0830df9575944637319cd611c2cb76099fb0cac8bbdfee3c5188a"
+hash = "4bab8b47b7dec0f7880fea8a37cd062bc661f797db2ca9b93fac7c302a5a1025"
 
 [[files]]
 file = "config/iChunUtil_KeyBinds.cfg"
@@ -9986,7 +10566,7 @@ hash = "7a06e7e5473fc4e3e64026005005b0c7fcdfc45c97189815c35822ddebf69c60"
 
 [[files]]
 file = "config/mtsconfig.json"
-hash = "9a5e349b7ec64e3bf348e8657b24a4c9c3cc864445d27d1f030f5434638e6521"
+hash = "b3ed9a9bf2fdcd08c11f2732f2038bfeeb361616f3523c98a6598674a2a69ba7"
 
 [[files]]
 file = "config/mtsconfigclient.json"
@@ -10114,7 +10694,7 @@ hash = "e02d356177d3acc2f5d56b49139faf3553e85734bb7cbc2b7e4d58f543714306"
 
 [[files]]
 file = "config/shaders.properties"
-hash = "bf16c59f69c4bec88ee8cbef73157c86addc14bc9d356450b38a3781fc7d5c13"
+hash = "884bedb868b6cdf3621b9a81ef8ca57b6130edd3150db74e2a12817a2a3afabf"
 
 [[files]]
 file = "config/shadersfixer/mixins.cfg"
@@ -10150,7 +10730,7 @@ hash = "e5e3f6dfb7deebbe932f03735a407fa87e967c85bf92dcaa23371f0a4e039719"
 
 [[files]]
 file = "config/splash.properties"
-hash = "8e03daeb83a0fe6a5d777ec6bb8db629fcb2e791d507cd86fe2076aa12ac9fc2"
+hash = "65c8c66f4901e01bba017f6e98e4261c53599e5c77e28402bb868b8c6fd8fb66"
 
 [[files]]
 file = "config/structurelib.cfg"
@@ -10198,7 +10778,7 @@ hash = "3eccabc9f23be45ef526c68bd0424495a0f67b6ae403ebcf5cbaca7bd3b1b7fc"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/en_US.lang"
-hash = "b463de62db2835afe4b5b53e02e2b8ea42812ee0af14545823a00abbcdb4e6db"
+hash = "7f16fce19cb93842df4bae7302199e52b98f00989728094050fe3d16c607a71c"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/es_ES.lang"
@@ -10650,91 +11230,91 @@ hash = "f9da5f5fd79482d86950ce4e8a9d5397c52caddae5a03d0daa7b5481bdc9b43a"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/cs_CZ.lang"
-hash = "d48fec5512ce0e56c2ed2f276fa2bdbf3e03190287493a699059ef7120da0fda"
+hash = "9444e1f9f9df7fc4aa1806694362f0e9d719f891b4f7c1b14f4ec3ec350ab8cc"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/da_DK.lang"
-hash = "d48fec5512ce0e56c2ed2f276fa2bdbf3e03190287493a699059ef7120da0fda"
+hash = "9444e1f9f9df7fc4aa1806694362f0e9d719f891b4f7c1b14f4ec3ec350ab8cc"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/de_DE.lang"
-hash = "cd9d22e6821ce03efcb53214b1f1a66b3cafc0071f76904ebb89bd171e28d4bd"
+hash = "3c5235d96ad0d2b86b1967abc430db31c4c4b2cb90d41a5b682e268993a1bfec"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/es_ES.lang"
-hash = "cf6d79a2742f899d511a16a4eee8242300e831fbee922c81570e3a5de024f3f8"
+hash = "c6b6f8430e5971cd48676dfe103e26553da8f6da1a6ca9dc79f28fe62a30774c"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/fi_FI.lang"
-hash = "d48fec5512ce0e56c2ed2f276fa2bdbf3e03190287493a699059ef7120da0fda"
+hash = "9444e1f9f9df7fc4aa1806694362f0e9d719f891b4f7c1b14f4ec3ec350ab8cc"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/fr_FR.lang"
-hash = "892222d3de86ce4eb5dc3652ca1585e46cce47aeaeec64522530c4ad4631bbb6"
+hash = "f32f2e88360b96b070f926e67011a29e4f443a95f42b0a465aeb8a179e2f04d7"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/it_IT.lang"
-hash = "68b960f04060f59bd4d124266675ec9ba488a38b714e569c2ec39ed7ff3da5ea"
+hash = "994ea573d9b90b35242c3880cab3c3d8d15af7ab62ec0a870c06ace1d87037a9"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/ja_JP.lang"
-hash = "d4f33afe641957564f1d3454c568e346c64c492d02d35a68fc4202c88b08220f"
+hash = "02693b59ffdb93d07c468f5c10ca6d7b6a64e8a8dee8cfc9ad273d30f902d6d6"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/ko_KR.lang"
-hash = "d48fec5512ce0e56c2ed2f276fa2bdbf3e03190287493a699059ef7120da0fda"
+hash = "9444e1f9f9df7fc4aa1806694362f0e9d719f891b4f7c1b14f4ec3ec350ab8cc"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/nl_NL.lang"
-hash = "d48fec5512ce0e56c2ed2f276fa2bdbf3e03190287493a699059ef7120da0fda"
+hash = "9444e1f9f9df7fc4aa1806694362f0e9d719f891b4f7c1b14f4ec3ec350ab8cc"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/no_NO.lang"
-hash = "d48fec5512ce0e56c2ed2f276fa2bdbf3e03190287493a699059ef7120da0fda"
+hash = "9444e1f9f9df7fc4aa1806694362f0e9d719f891b4f7c1b14f4ec3ec350ab8cc"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/pl_PL.lang"
-hash = "0db4b8bdc745bc79e7ea33a73b79807dedfc90bfdf0e6119be3c00cf5a5510f2"
+hash = "8214d4fb63fc25d61b85cdb56074ca2a09af489e24ddaae0ab79925a9f5bfecb"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/pt_PT.lang"
-hash = "d48fec5512ce0e56c2ed2f276fa2bdbf3e03190287493a699059ef7120da0fda"
+hash = "9444e1f9f9df7fc4aa1806694362f0e9d719f891b4f7c1b14f4ec3ec350ab8cc"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/ro_RO.lang"
-hash = "6590a1adec99fab5378af66e8af81b98fe06f4ecf12c49bd68cae5b012a9e64c"
+hash = "2891bf95fd4accc078f574dab3603720947bcfe109a241084359bc353a4435c2"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/ru_RU.lang"
-hash = "dfa8ebfc4fd18dac0e6a5244515e851f97ebf5bf9a52f283aac5bc4b23929d28"
+hash = "c01a8b4de5b73660c82ad18dd96e6a6ef799ec666eb8471fc3f45274d3795cd1"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/sk_SK.lang"
-hash = "d48fec5512ce0e56c2ed2f276fa2bdbf3e03190287493a699059ef7120da0fda"
+hash = "9444e1f9f9df7fc4aa1806694362f0e9d719f891b4f7c1b14f4ec3ec350ab8cc"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/sv_SE.lang"
-hash = "d48fec5512ce0e56c2ed2f276fa2bdbf3e03190287493a699059ef7120da0fda"
+hash = "9444e1f9f9df7fc4aa1806694362f0e9d719f891b4f7c1b14f4ec3ec350ab8cc"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/tr_TR.lang"
-hash = "d48fec5512ce0e56c2ed2f276fa2bdbf3e03190287493a699059ef7120da0fda"
+hash = "9444e1f9f9df7fc4aa1806694362f0e9d719f891b4f7c1b14f4ec3ec350ab8cc"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/uk_UA.lang"
-hash = "1850a7df71a8e040fc32834569e48b2f0ecf8062764f11cdc27b5b7a2d432bcd"
+hash = "c18d0d6379431edc0a92322dee5aad61a2312d92e86602962afb98926fa5c5e9"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/vi_VN.lang"
-hash = "d48fec5512ce0e56c2ed2f276fa2bdbf3e03190287493a699059ef7120da0fda"
+hash = "9444e1f9f9df7fc4aa1806694362f0e9d719f891b4f7c1b14f4ec3ec350ab8cc"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/zh_CN.lang"
-hash = "7c7cbdc9ef8e67b9864c216d689330356313ee112e29cee6330c875936d4f185"
+hash = "9d98e91e05d15d76b93e5e02720484ee048f6ce65dbf83020759ce5d318d65f8"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/zh_TW.lang"
-hash = "d48fec5512ce0e56c2ed2f276fa2bdbf3e03190287493a699059ef7120da0fda"
+hash = "9444e1f9f9df7fc4aa1806694362f0e9d719f891b4f7c1b14f4ec3ec350ab8cc"
 
 [[files]]
 file = "config/txloader/forceload/minecraft/textures/gui/container/stonecutter.png"
@@ -11020,6 +11600,10 @@ hash = "535fa0b607f39a65a46690ee636db8b27354e7d0f0727d15cfe959fb666bfac2"
 [[files]]
 file = "mods/OpenSecurity/sounds/alarms/klaxon2.ogg"
 hash = "8ee6545db98086558bde7608f938bf0b28f9208315e72fdb32bdd87b90eaf2bc"
+
+[[files]]
+file = "mods/ServerUtilities-2.5.8.jar.disabled"
+hash = "73cc289acab31dcf6ee6f6caa9bbc88703edba14dff65cb6b99c8ffa567d5f08"
 
 [[files]]
 file = "mods/adventure-backpack.pw.toml"
@@ -11881,7 +12465,7 @@ hash = "474a12b438274c3582c619107b0fad3815213825867ce4dd7e751ce6dd0b5fe5"
 
 [[files]]
 file = "scripts/NEI.zs"
-hash = "39470fb7aab5abeb5e423b34c5737154d72e6b883e53527f0d0abcce817da470"
+hash = "61406cb81d0c3b8405651ab0cb46ba0647279f556efa197f9bd8b357e22997f0"
 
 [[files]]
 file = "scripts/adventurebackpack.zs"
@@ -11997,7 +12581,7 @@ hash = "46ae5dc4a54d42262bae12bc4337a405904d798331ebd4ce41858be893d9858d"
 
 [[files]]
 file = "serverutilities/serverutilities.cfg"
-hash = "ff24158c2723571a82a4d35235b4b3033df6f27780eb557ec8cd7930538e2902"
+hash = "cd274a3ca6e001aefd310c2f2e87918921b3c5ecb6fe912ced0a3be173bf245d"
 
 [[files]]
 file = "start.bat"
