@@ -5,5 +5,5 @@ pin = true
 
 [download]
 hash-format = "sha256"
-hash = "887574ea5ea35f250c3c6483b77edd4923ebf2e73c688401c6dc3fceecc92ead"
+hash = "65fca1d048e23798bc9f644e6d18bf51b2b77b5b3055e961b8ce49dad94e3cac"
 url = "https://github.com/GTNewHorizons/LunatriusCore/releases/download/1.2.1-GTNH/LunatriusCore-1.2.1-GTNH.jar"
