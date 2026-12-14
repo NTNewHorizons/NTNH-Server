@@ -11192,7 +11192,7 @@ metafile = true
 
 [[files]]
 file = "mods/catalogue-vintage.pw.toml"
-hash = "f31afca38862d2fbbf8eaec7f324770f86556d48a53aeff5817327d18d5e5361"
+hash = "8a05780134d50b26339b8c1d99c1cfe06d49034cbbb7e4ce108e1b3e06eb4563"
 metafile = true
 
 [[files]]
@@ -11476,6 +11476,10 @@ hash = "e5e411f9187cadcdcdb0cc8558d1b1ca53fcd5db5a0a2b80123eb7b9139c524f"
 metafile = true
 
 [[files]]
+file = "mods/immersivevehicleslegacy-a33cd7c.jar"
+hash = "dc63e9bf2d85ffecd871d61e0dc283691bb993c69b3c9aab4810ad953d0a8dea"
+
+[[files]]
 file = "mods/improving-minecraft.pw.toml"
 hash = "dcc6d72ce3355dd3b2e13b1509acceeef2613727c8c790d8e0270b2749f31e1d"
 metafile = true
@@ -11709,6 +11713,10 @@ metafile = true
 file = "mods/projectred.pw.toml"
 hash = "ce89fa0b4bb4b2da52766260a25fd49fe293716fab0f04083f652eb783a7e31c"
 metafile = true
+
+[[files]]
+file = "mods/prospectingcraft-58b2c2e.jar"
+hash = "607a92d25a4a0e4fc087c4c597fdec1db2ca8a84c5a2155bf307f42cb128fce3"
 
 [[files]]
 file = "mods/random-things.pw.toml"
