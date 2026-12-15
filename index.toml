@@ -11370,11 +11370,11 @@ hash = "8009a5612b80996ebab83214401cea07f5ed2b146562d202e10e34061e17bac1"
 
 [[files]]
 file = "docs/mod-credits.md"
-hash = "c2ed9f4dd3fe314d044a45a85428443faab68a2f659e9232ae6c356fb832c285"
+hash = "1d67e86c3ef588fa6a9be835867ecc8b6d5a13062aab064829639f0aab8d1a52"
 
 [[files]]
 file = "docs/pack-audit.md"
-hash = "3482c908c2fdb48cc93bc7084e26cb1ca7223049ff5f192b7275d098ad3e3abb"
+hash = "e8e759c3e01ef1e00b24ec58046081eb8fb23c38576b47b34456f58103d9a5e4"
 
 [[files]]
 file = "falsepattern/com.github.GTNewHorizons-DataFixerUpper-J8-10.0.21-2-preshadow.jar"
@@ -11776,7 +11776,7 @@ metafile = true
 
 [[files]]
 file = "mods/catalogue-vintage.pw.toml"
-hash = "f31afca38862d2fbbf8eaec7f324770f86556d48a53aeff5817327d18d5e5361"
+hash = "8a05780134d50b26339b8c1d99c1cfe06d49034cbbb7e4ce108e1b3e06eb4563"
 metafile = true
 
 [[files]]
@@ -11916,7 +11916,7 @@ metafile = true
 
 [[files]]
 file = "mods/enhanced-mob-variants.pw.toml"
-hash = "ebd253db606d8a40ff6886c8ee92a297c7ccdf6041b8701ed5a04729cbb43e02"
+hash = "a83959c6fafb52d2cb7e18983106e1e904a24ab47f51011fb79e816dc2a9bd06"
 metafile = true
 
 [[files]]
@@ -12031,7 +12031,7 @@ metafile = true
 
 [[files]]
 file = "mods/hbm-s-nuclear-tech-git.pw.toml"
-hash = "e9137cbd27ab9ef31190dfc4f0ec4a55fc7df9272dd1cfa585e30f82e55d9623"
+hash = "e73d221ec627e12644e2a47f8294235c4e46a1b4b21fb39a131e2ad9706e2e08"
 metafile = true
 
 [[files]]
@@ -12111,11 +12111,6 @@ metafile = true
 [[files]]
 file = "mods/minemoticon.pw.toml"
 hash = "129284365cc556bf0e5e1c2b6680951af8ac0bf763dbb61139bc61ef18ccb33e"
-metafile = true
-
-[[files]]
-file = "mods/minetweaker-recipemaker.pw.toml"
-hash = "3000dac8923c50cf1ebd139a6c2dafdc226a1fbaaeecf6b05f8dfe082c2b40f1"
 metafile = true
 
 [[files]]
@@ -12324,7 +12319,7 @@ metafile = true
 
 [[files]]
 file = "mods/schematica.pw.toml"
-hash = "678be16d23b81c8dd24f2f8df48b24aac3a176b962d146ad5a6a6c6eaa61b36b"
+hash = "12d2de3784ff38d334fdfab8db4db4e53abee3d46b976daa2dd19c53791048d8"
 metafile = true
 
 [[files]]
@@ -12465,10 +12460,6 @@ metafile = true
 [[files]]
 file = "scripts/HarvestCraft.zs"
 hash = "dd330c691ada41ed7a9e43449d00b25a7e071cafe0b0ea4ea8af69fe8077f593"
-
-[[files]]
-file = "scripts/MineTweakerRecipeMaker.zs"
-hash = "474a12b438274c3582c619107b0fad3815213825867ce4dd7e751ce6dd0b5fe5"
 
 [[files]]
 file = "scripts/NEI.zs"
