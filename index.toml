@@ -11290,7 +11290,7 @@ hash = "e8126db13d9b13f4f518f86322dcf17e697215cf43c8dda8d41d0b8d56f5f1f2"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/ru_RU.lang"
-hash = "846af6f0c7434ac56361dfef37c9f76b47adb4539f04930a746a2928866280d2"
+hash = "f783aefe07ffe3c282b1774615b86c6420040db42f7825a638a6e39219aa60ae"
 
 [[files]]
 file = "config/txloader/forceload/hbm/lang/sk_SK.lang"
