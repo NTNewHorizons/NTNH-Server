@@ -1,8 +1,8 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": -1276458623384728704,
-      "questIDLow:4": -6029980129346970130
+      "questIDHigh:4": 6107657297413227965,
+      "questIDLow:4": -5024519252989972104
     }
   },
   "properties:10": {
@@ -17,19 +17,19 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The §3Teleporter§r can be used to teleport players, and entities in general, to a specific location.\n\nRight-click a block with the §6Telelinker§r to set the desired exit position, then shift-click the teleporter with the telelinker to configure the teleporter.\n\n§2The teleporter is a one way trip so it is advised that multiple are made.\n\nInterdimensional teleportation using teleporters requires a very expensive type of fuel, so it is recommended that other teleportations methods are used, such as AE2 Spatial. For fuel-free same-dimension travel, see the §3Xenium Resonator Satellite§r quest.",
+      "desc:8": "The §6Stone Age§r is behind you - welcome to the Metal Age!\n\nOther chapters now have quests for you as well: §3Kill All the Things§r, §3Building and Decorating§r, §3Arsenal§r, §3Applied Energistics 2§r and §3Tips and Tricks§r. Check the chapter list.\n\nYour next goal is the §6Anvil§r - many NTM machines and parts are made on it.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "hbm:tile.machine_teleporter"
+        "id:8": "minecraft:iron_block"
       },
-      "isMain:1": 0,
+      "isMain:1": 1,
       "isSilent:1": 0,
       "is_final:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "Teleporter",
+      "name:8": "Metal Age",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -58,33 +58,27 @@
       "visibility:8": "NORMAL"
     }
   },
-  "questIDHigh:4": -991133818559772250,
-  "questIDLow:4": -9103371803047121654,
-  "rewards:9": {},
-  "tasks:9": {
+  "questIDHigh:4": -7018651477296855465,
+  "questIDLow:4": -8725395520225007410,
+  "rewards:9": {
     "0:10": {
-      "autoConsume:1": 0,
-      "consume:1": 0,
-      "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "ignoreDisabled:1": 0,
       "index:3": 0,
-      "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 0,
-      "requiredItems:9": {
+      "rewardID:8": "bq_standard:item",
+      "rewards:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 0,
+          "Damage:2": 130,
           "OreDict:8": "",
-          "id:8": "hbm:tile.machine_teleporter"
-        },
-        "1:10": {
-          "Count:3": 1,
-          "Damage:2": 0,
-          "OreDict:8": "",
-          "id:8": "hbm:item.linker"
+          "id:8": "enhancedlootbags:lootbag"
         }
-      },
-      "taskID:8": "bq_standard:retrieval"
+      }
+    }
+  },
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
     }
   }
 }
