@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "META.md"
-hash = "d1319ddf02b5d921e3b73bda703d2e36567353719236792c1c3c339536e19042"
-
-[[files]]
 file = "config/AE2Stuff/readme.txt"
 hash = "0267af34c1928a0ff3a23a40546dbd457eea83726cb4a8cb96ac9340fe9343f0"
 
@@ -11937,12 +11933,12 @@ file = "hbmComputerUpload/script.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "install-packwiz.bat"
-hash = "66cffe76ec3e659072e1237fe1ba1f41f7ee5072dee0ce9c352148ee0a5d4470"
+file = "install.bat"
+hash = "9b978058d73650a1492803dfde2ef788cafd65d3f8268076c15d6e3b75b28c51"
 
 [[files]]
-file = "install-packwiz.sh"
-hash = "d6b16858f9e36bec35aae4cc3799402879eabab566e5adce27fbc08a91dbf1d6"
+file = "install.sh"
+hash = "da2e034835042ffaebce2097a823a5dd1463be0af031ea6eb9cc0e0978276225"
 
 [[files]]
 file = "java9args.txt"
@@ -12723,10 +12719,6 @@ hash = "11a2316ac923d3ed54b4735edea713f13e5d91f558d124febea30bb54c4e43d1"
 metafile = true
 
 [[files]]
-file = "mods/primordium-1.1.0.jar"
-hash = "203ecad474062e9670cef067d19a3d62c9ecded1428ad649a669621c30396a60"
-
-[[files]]
 file = "mods/primordium.pw.toml"
 hash = "4ca127f56ae51fda288c470c999b1628c40b22face3b32560e3f85c8d2f837cb"
 metafile = true
@@ -13054,8 +13046,16 @@ hash = "b18bba1684a3bafb368392a892af31b8a4fd5e319209fd1d9b7345fc74e4dcc6"
 
 [[files]]
 file = "start.bat"
-hash = "2c4e33482e35c1cbc1dffc9b85830e7bb7c910d67e86f997524302369911fc12"
+hash = "c44f3d053f39372339f79997a401aa4097e423f9c1d2941944c5bdc9a19a11e7"
 
 [[files]]
 file = "start.sh"
-hash = "be65cbf333c8b7558ce23d646050301f1c3fa50f3cb924ac1de5027b85032976"
+hash = "2246f043b975c2ad269ee90eb6f87174a553405a8d972d66115e4b0de9e99d7d"
+
+[[files]]
+file = "update.bat"
+hash = "00d3e06afbce9968739b09e510119814f420f206ca814783156ed3e5d1262e73"
+
+[[files]]
+file = "update.sh"
+hash = "c85f5bd143fa4dc1ee1dc4460e222933e66993c5890a5af66b27e49b4de2c398"

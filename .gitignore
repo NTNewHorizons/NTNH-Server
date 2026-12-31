@@ -29,14 +29,14 @@ permissions.yml
 /stats/
 /data/
 
-# Installed-server version marker (written by install.sh / update.sh)
-.ntnh-version
-
-# Packwiz installer state
-.packwiz-installer/
-packwiz-installer-bootstrap.jar
-
 # OS artifacts
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Written by install.sh / start.sh
+/.ntnh-*
+/packwiz.json
+/packwiz-installer*.jar
+/mods.old/
+/mods/lwjgl3ify-*.jar
