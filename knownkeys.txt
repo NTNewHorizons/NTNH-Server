@@ -1,0 +1,271 @@
+key.attack
+key.use
+key.forward
+key.left
+key.back
+key.right
+key.jump
+key.sneak
+key.drop
+key.inventory
+key.chat
+key.playerlist
+key.pickItem
+key.command
+key.screenshot
+key.togglePerspective
+key.smoothCamera
+key.sprint
+key.fullscreen
+key.hotbar.1
+key.hotbar.2
+key.hotbar.3
+key.hotbar.4
+key.hotbar.5
+key.hotbar.6
+key.hotbar.7
+key.hotbar.8
+key.hotbar.9
+ae2wct.OpenTerminal
+ae2wct.OpenMagnetFilter
+ae2wct.SwitchMagnetMode
+ae2stuff.key.mode
+backhand.swap_offhand
+key.toggle_focus.desc
+key.search_connected_inventories.desc
+key.control_operation.desc
+key.pick_block.desc
+key.betterquesting.quests
+hbm.key.calculator
+hbm.key.toggleBack
+hbm.key.toggleMagnet
+hbm.key.toggleHUD
+hbm.key.dash
+hbm.key.trainInv
+hbm.key.slamkey
+hbm.key.qmaw
+hbm.key.reload
+hbm.key.gunPrimary
+hbm.key.gunSecondary
+hbm.key.gunTertitary
+hbm.key.craneMoveUp
+hbm.key.craneMoveDown
+hbm.key.craneMoveLeft
+hbm.key.craneMoveRight
+hbm.key.craneLoad
+hbm.key.ability
+hbm.key.abilityAlt
+hbm.key.copyToolAlt
+hbm.key.copyToolCtrl
+key.openCompendium
+navigator.key.action
+openblocks.keybind.vario_switch
+openblocks.keybind.vario_vol_up
+openblocks.keybind.vario_vol_down
+schematica.key.load
+schematica.key.save
+schematica.key.control
+schematica.key.layerInc
+schematica.key.layerDec
+key.serverutilities.nbt
+key.serverutilities.trash
+asjcore.noEntityInteract
+keys.adventureBackpack.openInventory
+keys.adventureBackpack.toggleActions
+ae2fc.key.OpenTerminal
+ae2fc.key.Restock
+ae2fc.key.PickBlock
+Reload Shaders
+Toggle Shaders
+Shaderpack Selection Screen
+Print GLSM Debug
+Zoom
+Baubles Inventory
+key.betterHud.open
+bbw.key.mode
+bbw.key.fluidmode
+key.craftingtweaks.rotate
+key.craftingtweaks.balance
+key.craftingtweaks.clear
+key.craftingtweaks.toggleButtons
+key.craftingtweaks.compress
+key.craftingtweaks.decompress
+Options Gui
+key.toggleCleanView
+key.materialCosts
+key.clipboardPaste
+waila.keybind.wailaconfig
+waila.keybind.wailadisplay
+waila.keybind.liquid
+waila.keybind.recipe
+waila.keybind.usage
+waila.keybind.details
+Speak
+Gliby's Options Menu
+ingameinfoxml.key.toggle
+jecalculation.key.gui_craft
+jecalculation.key.gui_math
+Open Key Wizard
+key.mm-ctrl
+key.mm-cut
+key.mm-copy
+key.mm-paste
+key.mm-reset
+Open Mobs Info GUI
+key.fart.desc
+openmodslib.key.calc
+key.openglasses.interact
+key.openglasses.interactToggle
+2.1. Increase the reverse
+2.2. Decrease the reverse
+2.3. Zero the reverse
+3.1. Increase the regulator
+3.2. Decrease the regulator
+3.3. Zero the regulator
+1. Toggle brakes
+4.1. Toggle stoker
+4.2. Activate sound signal
+4.3. Toggle headlights
+5.1. Open workbench
+5.2. Open furnace
+6. Toggle debug options
+7. Toggle track boxes rendering
+Open Equipment
+signpic.key.gui
+gui.xaero_switch_waypoint_set
+gui.xaero_instant_waypoint
+gui.xaero_toggle_slime
+gui.xaero_toggle_grid
+gui.xaero_toggle_waypoints
+gui.xaero_toggle_map_waypoints
+gui.xaero_toggle_map
+gui.xaero_enlarge_map
+gui.xaero_waypoints_key
+gui.xaero_zoom_in
+gui.xaero_zoom_out
+gui.xaero_new_waypoint
+gui.xaero_display_all_sets
+gui.xaero_toggle_light_overlay
+gui.xaero_minimap_settings
+gui.xaero_open_map
+gui.xaero_open_settings
+gui.xaero_map_zoom_in
+gui.xaero_map_zoom_out
+gui.xaero_quick_confirm
+key.cofh.empower
+key.cofh.multimode
+key.sort_config
+key.sort_nogui
+key.sort_gui
+key.dropoff
+key.bogosorter.controls_button
+key.carbon_config.key
+key.control
+Profile GUI
+Chunk loading minimap
+Chunk redraw visualization
+key.craftpresence.config_keycode.name
+key.container_interaction.desc
+key.wireless_extra_action.desc
+key.wireless_mode_switch.desc
+nei.options.keys.gui.enchant
+nei.options.keys.gui.potion
+nei.options.keys.gui.prev
+nei.options.keys.gui.next
+nei.options.keys.gui.hide
+nei.options.keys.gui.search
+nei.options.keys.gui.overlay
+nei.options.keys.gui.craft_items
+nei.options.keys.gui.getprevioussearch
+nei.options.keys.gui.getnextsearch
+nei.options.keys.gui.next_tooltip
+nei.options.keys.recipe.recipe
+nei.options.keys.recipe.usage
+nei.options.keys.recipe.back
+nei.options.keys.recipe.prev_machine
+nei.options.keys.recipe.next_machine
+nei.options.keys.recipe.prev_recipe
+nei.options.keys.recipe.next_recipe
+nei.options.keys.bookmark.add
+nei.options.keys.bookmark.favorite
+nei.options.keys.bookmark.favorite_item
+nei.options.keys.bookmark.remove_recipe
+nei.options.keys.bookmark.pull_items
+nei.options.keys.bookmark.chat_link
+nei.options.keys.bookmark.hide
+nei.options.keys.itemzoom.toggle
+nei.options.keys.itemzoom.hold
+nei.options.keys.itemzoom.zoom_in
+nei.options.keys.itemzoom.zoom_out
+nei.options.keys.world.chunkoverlay
+nei.options.keys.world.moboverlay
+nei.options.keys.world.highlight_tips
+nei.options.keys.world.dawn
+nei.options.keys.world.noon
+nei.options.keys.world.dusk
+nei.options.keys.world.midnight
+nei.options.keys.world.rain
+nei.options.keys.world.heal
+nei.options.keys.world.creative
+nei.options.keys.copy.name
+nei.options.keys.copy.oredict
+nei.options.keys.copy.identifier
+key.locate_item_flow.desc
+key.chromatictooltips.next_page
+key.chromatictooltips.previous_page
+effortless.key.uiKey
+nei.options.keys.gui.findit.find_block
+nei.options.keys.gui.findit.find_item
+asjcore.orthoProjection
+nei.options.keys.gui.pattern_view
+ae2fc.key.OpenCraftingTerminal
+ae2fc.key.OpenLevelTerminal
+ae2fc.key.OpenInterfaceTerminal
+ae2fc.key.OpenPatternTerminal
+ae2fc.key.OpenPatternExTerminal
+key.anextratouch.free_look
+key.freecam.toggle
+key.freecam.resetTripods
+key.freecam.playerControl
+key.guidenh.open_guide_home
+key.guidenh.open_guide
+key.guidenh.guide_page_back
+key.guidenh.guide_page_forward
+key.guidenh.open_scene_editor
+key.guidenh.cycle_region_wand_mode
+key.fastBlockPlacing.desc
+key.ae2_terminal_search
+nei.options.keys.nee.count
+nei.options.keys.nee.ingredient
+nei.options.keys.nee.preview
+nei.options.keys.nee.nopreview
+nei.options.keys.bookmark.open_crafting_tree
+key.cycle_controller_animation.desc
+Open sound muffler screen
+key.ping
+iris.keybind.reload
+iris.keybind.toggleShaders
+iris.keybind.shaderPackSelection
+angelica.keybind.zoom
+angelica.keybind.fps_reducer_force
+angelica.keybind.fps_reducer_disable
+key.bogosorter.pin_slot
+key.carbon_config.dep
+Rescan Key
+key.immersivevehicleslegacy.config
+nei.options.keys.bookmark.favorite.combo
+nei.options.keys.bookmark.favorite_item.combo
+nei.options.keys.bookmark.remove_recipe.combo
+nei.options.keys.itemzoom.switch
+nei.options.keys.copy.name.combo
+nei.options.keys.copy.oredict.combo
+nei.options.keys.copy.identifier.combo
+hbm.key.cycleJetpack
+hbm.key.throttleUp
+hbm.key.throttleDown
+key.tarmor
+key.tgoggles
+key.tbelt
+key.tzoom
+key.guidenh.open_gui_capture
+nei.options.keys.gui.tinkers_belt

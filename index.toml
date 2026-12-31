@@ -1,14 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "META.md"
-hash = "d1319ddf02b5d921e3b73bda703d2e36567353719236792c1c3c339536e19042"
-
-[[files]]
-file = "build-packwiz.sh"
-hash = "5282856258231130b903df84bd29b2bbd2ff157ef63bdf0a4213c4d909de05f1"
-
-[[files]]
 file = "config/AE2Stuff/readme.txt"
 hash = "0267af34c1928a0ff3a23a40546dbd457eea83726cb4a8cb96ac9340fe9343f0"
 
@@ -34,11 +26,11 @@ hash = "ee77a2420c3685191d6a227fd2ed188890667a14d0b7159ac6f4a51bfbcef317"
 
 [[files]]
 file = "config/AppliedEnergistics2/CustomRecipes.cfg"
-hash = "2df1353737b796ef554ac652149725068c731c592f8ce5fce6d62278cf99f22e"
+hash = "ab02014bd20473a4b6d650eba79651df502535efcd342c3abff9175183e488d6"
 
 [[files]]
 file = "config/AppliedEnergistics2/Facades.cfg"
-hash = "6cf4dd10355b2c0053432c891d2fed4c5c370306deaa95535d6d4f34c72c024f"
+hash = "1ca7dd6eb19515e89c420b9afa67033164810e6e53451bf1b9ad4aa5e07da24a"
 
 [[files]]
 file = "config/AppliedEnergistics2/MeteoriteLootTable.json"
@@ -597,8 +589,12 @@ file = "config/CoroUtil_DynamicDifficulty.cfg"
 hash = "4ad83caa3943c216fdf0184fc70716b53287ba94625484039e463163ca982ede"
 
 [[files]]
+file = "config/CustomMainMenu/gift.json"
+hash = "a786aeb41d7e75d91b0e38196d9405991acfe2f2e19bc3f4b63193c07bd2f8fc"
+
+[[files]]
 file = "config/CustomMainMenu/mainmenu.json"
-hash = "ec2135e662fcc368c340e5e8f9b0848c8c0faac9ee2ff5ed786a8c0862c6593e"
+hash = "97a084ae1b3cc90924d6ce1fd75daba676187b18df1b8671667ae269ebf3c50c"
 
 [[files]]
 file = "config/CustomOreGen/CustomOreGen_Config.xml"
@@ -1434,7 +1430,7 @@ hash = "c320a07243aa8084b971c355e2fa91c0bedb70765d1e3094f8f1036b5b21ed93"
 
 [[files]]
 file = "config/angelica-modules.cfg"
-hash = "8f457b940490ea5547bb0829c2ce16d92ba29dc4890923ed599d1f20d85766ae"
+hash = "0dcc542621c48cab28787f2899ad2eadbbec85e2e01067122529fb243124b26b"
 
 [[files]]
 file = "config/angelica-options.json"
@@ -1502,7 +1498,7 @@ hash = "fcd0f9aca1655912fe4981a5b0fb8d8f290cf11e68270b686fe7ab0efed21b4c"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests.json"
-hash = "369a4ec8e3036f9f83d89757ed1a951d3c4a432b393c2570d6a6ec8eb00b656e"
+hash = "cd66f11070bc7adc475217850ae776891788add67a4ee6bbfbb5c1e78326f9f8"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/QuestLines/AdvancedLogistic-vNAB2bS7S9uSc1gAlAccnA==/AUTOCALAutomatic-t2HnBelkRiKkjGv9JoKjLw==.json"
@@ -6478,7 +6474,7 @@ hash = "1ffd3161f84011f61b7794c1160f0e599a124c8cec8817146c8b12422293b15a"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAABQ==/PrintedCircuits-iB1EGyUSQ9J_bazjShL7Zw==.json"
-hash = "aec54d278f1f06447bbd9dd4e48f4b84734f9b61b4357977fb062055d87afc23"
+hash = "ff1bdf0ed216948e1c8864af89b3c7aa32a71e14f9382fe33207d2a0e3b82d94"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAABQ==/PriorityCard-LyYpeXL8OLS8kaU3ppPTDw==.json"
@@ -9226,7 +9222,7 @@ hash = "fb83c99680d0399ce88d37242d11a3444eff7ac6215d84b7411e0d9987c3771e"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Tier2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/Microchip-Lc9HRIDwRZa0u-M3Ze6ZiQ==.json"
-hash = "c50c459e3ecaff30c2d2a38615207760ab93e85cfae1cc269a34183ef88769b2"
+hash = "9363a2c067ed86e9f2ccbb0eccce4ed936f57b2ebca129ae94a0ae5ea5715115"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Tier2OilAge-AAAAAAAAAAAAAAAAAAAAAQ==/MilitaryGradeCir-AAAAAAAAAAAAAAAAAAAAIw==.json"
@@ -9398,7 +9394,7 @@ hash = "6a4102f322a9934e7c02ff0b209136c456f21134ced192b8a64e01a482051dc5"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Tier3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/DamagedWafers-qAVHoN5z8n4gC9X6LpmHFQ==.json"
-hash = "d5855bc3c136dcd4e59d1940b11b4ba1a63adb149c5b78ec87e2244aa193bf84"
+hash = "a83260c94e710b953a5f2d597c8dd26b5b9fdd42e192208ed9789843691f23f2"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Tier3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/DeshStamps-MFweFzQDQg2L-9X4_I8o-Q==.json"
@@ -9698,7 +9694,7 @@ hash = "3237b202a07c1fae86c4bdeef94c8656710da12dd78b429fe7c061c147b94f12"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Tier3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/VersatileIntegra-AAAAAAAAAAAAAAAAAAAAKA==.json"
-hash = "6d19097509d81a24c722c77c51bfb34cef14d27f36eecde784dfb49f6e2d4f83"
+hash = "c981f7d34ee58fb1c413f993d323355f01cb64503f35d1ebb9b4d22f4952af14"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Tier3ReactorsAge-AAAAAAAAAAAAAAAAAAAAAg==/WatzPowerplant-AAAAAAAAAAAAAAAAAAAApg==.json"
@@ -9806,7 +9802,7 @@ hash = "d0cf0a812d35bde8f0036c5cddeb6b6e6f968c875aca2f825ae044d046a95712"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Tier3SpaceAge-enTskTtvRdajee3UMSgXKg==/GaAsMicrochip-RlMghj5vA21RJ0AyuOAkIA==.json"
-hash = "f73d0bb1fbf196a707f888dc7231466c4a632852ea7c92d5c5a0654ba6c8dd81"
+hash = "d78156501d3123aa0f5c845b9fb07668cc0943460a96731f77d81b33e508b704"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Tier3SpaceAge-enTskTtvRdajee3UMSgXKg==/GalliumArsenide-DeOqQyXwQRq5RNcDa5l0ug==.json"
@@ -10082,7 +10078,7 @@ hash = "956adfb43dfd03d9201bbbf52ec8a677626ae282f7d8b7b2d79eef302ae425d2"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Tier4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/HighDensityChip-vGEjANbRlUktkJFy4BIUyQ==.json"
-hash = "449cf8919a527f3372724c2f15ba8e068568fa2975034e574b062db2561f5bfd"
+hash = "167ad45e47fb7c62520c4f23d6ef2686e8623b2bd18e22ddf467264f3781d19b"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Tier4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/ICF-AAAAAAAAAAAAAAAAAAAAig==.json"
@@ -10170,7 +10166,7 @@ hash = "aec1c78447e52a254cd162082e53f105ab3f117a4d3b5acd0859719a73e51e5b"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Tier4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/SolidStateQuantu-AAAAAAAAAAAAAAAAAAAAGA==.json"
-hash = "3e77ac659de108bf73a933229f9a344b496d30bdab812ad3e7db7ca532c89e48"
+hash = "19a4edb4b8fecdefd91715830374d3cb42d307f7b7428fbd9cb31666bfd98c9a"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/Quests/Tier4EndGame-AAAAAAAAAAAAAAAAAAAAAw==/SparkLaserCrysta-AAAAAAAAAAAAAAAAAAABBA==.json"
@@ -10310,7 +10306,7 @@ hash = "25aafed3bd5a1648d722f5697b017a38d9a4ec03072e80e78e1d8edcfefee756"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests/template.lang"
-hash = "5b3d1fef83c2fb32e8b23920ab03e8db9af3e47f39b01cf90d2c0b7f32970c1f"
+hash = "dff8fe80aca78c596c158d69a515bbe1808f98ada29e259d00cee78abdeffab1"
 
 [[files]]
 file = "config/betterquesting/questbook.cfg"
@@ -10734,7 +10730,7 @@ hash = "9f9299fa8bef86351ce65f484924e513e0aaa7df620fc7faefc0f686b1cc79bc"
 
 [[files]]
 file = "config/etfuturum/experiments.cfg"
-hash = "debeaab0d85cb2a73483ade0a9cfc9cd19a59ebc7e8d81552b712c6d5040cf14"
+hash = "ad505b1f52d353270acb4ddf19f9401edd20a6b436286f80d44a717160d39d29"
 
 [[files]]
 file = "config/etfuturum/functions.cfg"
@@ -10778,7 +10774,7 @@ hash = "e029979ab0ba20280268ca8b1e1d3110310f9914a03a9998d5f93b1cbec4935f"
 
 [[files]]
 file = "config/fastcraft.ini"
-hash = "e3b10f8916b42ae8d6df28e1eeec3fc15e95a0496bfabc75209846f5af75718c"
+hash = "1ac43960e273f70c56e2d316b23b68e6ce52d1e8e621f84ef610c646c48c4a7b"
 
 [[files]]
 file = "config/fastequip.cfg"
@@ -10894,11 +10890,11 @@ hash = "1d83e8391f8029aecab54255a246a2a1cdafa0678c1841789c919fa285fa5ecd"
 
 [[files]]
 file = "config/hodgepodge.cfg"
-hash = "77c1fddc46e25df7a9d3e7c2b6b4c64deabead8ade4ab4978ee5e9afdb0e30a4"
+hash = "bcc8051646d3861b6c4dce9546a66846cf1283eeb6d1bc581ad554f3e9cdd632"
 
 [[files]]
 file = "config/hodgepodgeEarly.properties"
-hash = "52dd444714837cdfa70b7ebca0db19a34efc03c8c1d0c48d6daefb0f10aeb574"
+hash = "a8f8161abf8412300530d0d5ba05d1b5d0ae0d7c6bd66ec0064628dca86ac46e"
 
 [[files]]
 file = "config/hud.txt"
@@ -11118,7 +11114,7 @@ hash = "e02d356177d3acc2f5d56b49139faf3553e85734bb7cbc2b7e4d58f543714306"
 
 [[files]]
 file = "config/shaders.properties"
-hash = "940e55e9b6b61771a8bfd4f0164aa24f43ff5548b1c65a7cb55514ed866674a0"
+hash = "726e6e9096a15df121cefb40bc74528f241085fb131a33b6a0874a11625fd9a8"
 
 [[files]]
 file = "config/shadersfixer/mixins.cfg"
@@ -11154,7 +11150,7 @@ hash = "e5e3f6dfb7deebbe932f03735a407fa87e967c85bf92dcaa23371f0a4e039719"
 
 [[files]]
 file = "config/splash.properties"
-hash = "a5f6eae7447beee02223ed28a7a3c75ca7750adcca5581efc59f22bf00c52f03"
+hash = "5669c399dd72265de6b8adab8fd42134c0afbc95e4305012a7111efb28f2354a"
 
 [[files]]
 file = "config/structurelib.cfg"
@@ -11202,7 +11198,7 @@ hash = "7098c47ce9b724814df97f366e491aeb8107a68ff5746abe13b73458a55dc8e7"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/en_US.lang"
-hash = "6d97244b27be987b7faa59d094d551f0708a5f0a6310062c1249e60180fc4350"
+hash = "e87a83d6fc59fc9564955e7bf5bf7175465cc7cddb1261914dade82a23a57b1e"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/es_ES.lang"
@@ -11262,7 +11258,7 @@ hash = "a2f9aa369a2df81b07ba73b91b6bc0507780b96310929db32e3524b1c84a7923"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/ru_RU.lang"
-hash = "18bc554c16943da5cbe1daea8d4c26ab0537173f468d9634ca3a9949a10367d0"
+hash = "87e60ae27e9acdb853233ae78314cc4373872b4a35e4bcd1e8476af3c01aeb22"
 
 [[files]]
 file = "config/txloader/forceload/betterquesting/lang/sh_HR.lang"
@@ -11937,6 +11933,22 @@ file = "hbmComputerUpload/script.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "install.bat"
+hash = "adc1881899b1d49ff9d7e40c21462998b905b0442d0ae21916c79d12c49c0d7b"
+
+[[files]]
+file = "install.sh"
+hash = "050643f09c029c18b43c7b10f51c368f00c2622dcf749f411d721d48ae60d878"
+
+[[files]]
+file = "java9args.txt"
+hash = "4323ca4203c84371d4fe1698dad306f81858be97bfe6da2606e7fd1b81749c9d"
+
+[[files]]
+file = "knownkeys.txt"
+hash = "03450ff23a3ae8c690579725755495cc11cdd5b0959f6bd378203db6d456a58b"
+
+[[files]]
 file = "libraries/com/google/guava/guava/17.0/guava-17.0.jar"
 hash = "8c36a80ea613d0b6b8040a17cf837c5bbe3677bc1b06a058a6c174fdb787ebbc"
 
@@ -12006,7 +12018,15 @@ hash = "6c3338a4062c13dc2ce61630d9854d361a81656a4050e5080302f500dd4a8832"
 
 [[files]]
 file = "localconfig.cfg"
-hash = "14641eab2c089c2ef18d2a0ef41421b560355c9585a4c6d9c5ad736ae8677657"
+hash = "a13e54ffe120af02fac7a0fd4aed300c43a1e94a053e66423128ae7997902158"
+
+[[files]]
+file = "lwjgl3ify-forgePatches.jar"
+hash = "aad561d310c09aee25553fd43ba06ecda02023efe2dd12a12de81704cf9977f7"
+
+[[files]]
+file = "lwjgl3ify/lwjgl3ify-3.1.1.jar"
+hash = "3ff9690475bf08def34eeb19a0224314fa52953bdd9b19097a9b940601ce0645"
 
 [[files]]
 file = "minecraft_server.1.7.10.jar"
@@ -12061,7 +12081,7 @@ metafile = true
 
 [[files]]
 file = "mods/angelica.pw.toml"
-hash = "a5f644bc4abdee5269a9f95fc9a74df1227adcac37fd0c68615a8d7acf5ab691"
+hash = "3afbcc433c0cf56bd0d1c16f174ec5c50418e34b75ca665f9a0e806da5ea0034"
 metafile = true
 
 [[files]]
@@ -12121,7 +12141,7 @@ metafile = true
 
 [[files]]
 file = "mods/bdlib.pw.toml"
-hash = "67cd2a2dd72cbf7dfc43d18ec03864d3c64da09f147f63f3aab995a89e1aa4c0"
+hash = "d31dc17ae0bdbb739343d89778ec971487da299f43a1cf1b2f7a35028ba61424"
 metafile = true
 
 [[files]]
@@ -12201,12 +12221,12 @@ metafile = true
 
 [[files]]
 file = "mods/chisel.pw.toml"
-hash = "4743ce076827fee05e935bbba23219b897d6646da37ce1b746c65d14ea8d0fc5"
+hash = "27c82f1d9373cef85f3f8391cf966e4eca94d527540f9839792db3a5e0226049"
 metafile = true
 
 [[files]]
 file = "mods/chunkapi.pw.toml"
-hash = "f2fbf28f747320a147de3411fe09d116ff2779c23cb86ccb48f89e85eff561d3"
+hash = "476d4fc8313690398192adb1c71712992678f287323b3fca785defb0d18b2972"
 metafile = true
 
 [[files]]
@@ -12246,7 +12266,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "b7993ed7bd6543b27867c11007d4a98b843bdff10542dbe5d9420cd0d4441be1"
+hash = "098bdbb2d85a7511688220508f6eea855cf984e00986b2abe585b0eaf4cf895a"
 metafile = true
 
 [[files]]
@@ -12281,7 +12301,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-main-menu.pw.toml"
-hash = "6025670ff14b61a43e84e12d33cdd3c4d1761e981ce2fb5d1639b30382d0141f"
+hash = "f443f69da6ef86775f8ead2e773948b2664f1a58cb9fa6084df448467b76085d"
 metafile = true
 
 [[files]]
@@ -12346,7 +12366,7 @@ metafile = true
 
 [[files]]
 file = "mods/et-futurum-requiem.pw.toml"
-hash = "8df85996fed672a4d105fdac78c1c8cb41ccfdacef3710c47d54f74ed5f19bcf"
+hash = "f3f8857f07290c6f829036cf7d5f3950e6d2c05c65810d00127fe3db6df84401"
 metafile = true
 
 [[files]]
@@ -12436,7 +12456,7 @@ metafile = true
 
 [[files]]
 file = "mods/gtnhlib.pw.toml"
-hash = "952c2a63ffa3c6d90c93b338df732c4baeb1094de268e2901b22b4f794c32aa3"
+hash = "3de1f454bd8d2945873fdd048502b32aab7187867a646264e1b54fd9b3647a44"
 metafile = true
 
 [[files]]
@@ -12446,12 +12466,12 @@ metafile = true
 
 [[files]]
 file = "mods/hardcore-ender-expansion.pw.toml"
-hash = "1430e645bfa49d1af448ad24fae1cb49d3050c1dc25a08731ff24fd6c7da6330"
+hash = "3ffab664fef2aa7812be236000a40c4378c3ba936c22c76d0a565d99a421c76a"
 metafile = true
 
 [[files]]
 file = "mods/hbm-s-nuclear-tech-git.pw.toml"
-hash = "f626612d8c886c21bf522178da69e3dbb6d67085ec6bf2d94547ef79abb85059"
+hash = "3c0472d20a0999f78e09e1e51f3611f346fe1f029f89e9a3d1cc15c83b6979db"
 metafile = true
 
 [[files]]
@@ -12461,7 +12481,7 @@ metafile = true
 
 [[files]]
 file = "mods/hodgepodge.pw.toml"
-hash = "a32a777a553223edd60e9e53dbe61b1c1ae6f9e081ca2f6d47b91d6a70e8102f"
+hash = "1cea1317ff5fe15f1fa6215aadf426b25a0cfedeb248a889258b6ab888ac78ff"
 metafile = true
 
 [[files]]
@@ -12555,7 +12575,7 @@ metafile = true
 
 [[files]]
 file = "mods/modularui2.pw.toml"
-hash = "7d79fc07b890e8836b76938f20ea8a47d18f87d6d5b1b63000dddfae5f8eb814"
+hash = "351851d25d0c6cdc1dd6a9498e534ceeda11fbb42427df7f26af9a546ca345e5"
 metafile = true
 
 [[files]]
@@ -12615,7 +12635,7 @@ metafile = true
 
 [[files]]
 file = "mods/notenoughitems.pw.toml"
-hash = "7271709335e7576694f5a1a0ef9ab714894766988fbfd75fbeebb03393bc22aa"
+hash = "30d0ab0527a53bf71705f5633b74d0039046ad52a7b806d92f4e0cb8751f3e31"
 metafile = true
 
 [[files]]
@@ -12697,10 +12717,6 @@ metafile = true
 file = "mods/ping.pw.toml"
 hash = "11a2316ac923d3ed54b4735edea713f13e5d91f558d124febea30bb54c4e43d1"
 metafile = true
-
-[[files]]
-file = "mods/primordium-1.1.0.jar"
-hash = "203ecad474062e9670cef067d19a3d62c9ecded1428ad649a669621c30396a60"
 
 [[files]]
 file = "mods/primordium.pw.toml"
@@ -12893,6 +12909,10 @@ hash = "18e8ed591fd153e85a48f0c0673f9a6c5b5baff33c32dee1a401ed93d27e309d"
 metafile = true
 
 [[files]]
+file = "oauthprofiles.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
 file = "scripts/HarvestCraft.zs"
 hash = "dd330c691ada41ed7a9e43449d00b25a7e071cafe0b0ea4ea8af69fe8077f593"
 
@@ -12997,10 +13017,6 @@ file = "scripts/vending.zs"
 hash = "40646b39e492c1192650be6563ab2a364011f069d9515e049c58f1aa994c4026"
 
 [[files]]
-file = "server.jar"
-hash = "00d1ca02192c7efb87da95552ebf247021f1e1d642f86d0a03076314def11529"
-
-[[files]]
 file = "serverutilities/aurora.cfg"
 hash = "62a8633a6c057dff205853d870f1eed5c73d61b650e0872e023deec344de9bc3"
 
@@ -13013,13 +13029,33 @@ file = "serverutilities/client/sidebar_buttons.json"
 hash = "46ae5dc4a54d42262bae12bc4337a405904d798331ebd4ce41858be893d9858d"
 
 [[files]]
+file = "serverutilities/server/players.txt"
+hash = "c12b8e0131f3f6096b9ece5f1575fcdf3133be778658ac0051a04b6482d3aaca"
+
+[[files]]
+file = "serverutilities/server/ranks.txt"
+hash = "9d81ef8d1ae66e4cacf2e9f2ad9715d36daa1ed810211272bfd2ff3ea0c5bf69"
+
+[[files]]
+file = "serverutilities/server/stat_leaderboards.json"
+hash = "886f7e756dc4e50e1c5458e863ca3eec9cabf6ab9e39d7e8a7ffa43b4a8b18d3"
+
+[[files]]
 file = "serverutilities/serverutilities.cfg"
 hash = "b18bba1684a3bafb368392a892af31b8a4fd5e319209fd1d9b7345fc74e4dcc6"
 
 [[files]]
 file = "start.bat"
-hash = "2fab4024cd88b8e51c51b95f58cfb1a556d56fa576dc23b873ff43f6e75d8847"
+hash = "c44f3d053f39372339f79997a401aa4097e423f9c1d2941944c5bdc9a19a11e7"
 
 [[files]]
 file = "start.sh"
-hash = "79cb98c43b3797954abd0c32c9932d98f960326f03ace4141fa39350e8620e9d"
+hash = "fa400ed6096da45a8b549a4e1a315041375099c5719db11cb3797bec539102b8"
+
+[[files]]
+file = "update.bat"
+hash = "00d3e06afbce9968739b09e510119814f420f206ca814783156ed3e5d1262e73"
+
+[[files]]
+file = "update.sh"
+hash = "c85f5bd143fa4dc1ee1dc4460e222933e66993c5890a5af66b27e49b4de2c398"

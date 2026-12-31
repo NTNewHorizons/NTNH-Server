@@ -1,14 +1,14 @@
-name = "hodgepodge-2.8.43-pre"
-filename = "hodgepodge-2.8.43-pre.jar"
+name = "hodgepodge-2.8.46"
+filename = "hodgepodge-2.8.46.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "d0a3846623cac424018945f1e582a3169cf207103627e528ba8be6dc62a52541"
-url = "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.43-pre/hodgepodge-2.8.43-pre.jar"
+hash = "9f7b00c1df5a1523ea389918906bddfdfa3fe9a6860dda72a0237834f7962fb3"
+url = "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.46/hodgepodge-2.8.46.jar"
 
 [update.github]
 slug = "GTNewHorizons/Hodgepodge"
-tag = "2.8.43-pre"
+tag = "2.8.46"
 regex = "^hodgepodge\\-.+\\.jar$"

@@ -1,99 +1,57 @@
 # NTNH Server
 
-Server-side version of the **Nuclear Tech: New Horizons** modpack for Minecraft 1.7.10.
+Server pack for **Nuclear Tech: New Horizons** (Minecraft 1.7.10).
 
-> ⚠️ This repository is **auto-generated** from the [client repo](https://github.com/NTNewHorizons/NTNH). Files in `mods/`, `config/`, `scripts/`, `serverutilities/` are overwritten on each release.
+> This repository is generated from the [client repo](https://github.com/NTNewHorizons/NTNH) on every release. Changes made here are overwritten, so open PRs there: the server's own files are in [`server/files`](https://github.com/NTNewHorizons/NTNH/tree/main/server/files).
 
----
+## Requirements
 
-## Quick Start
+- 64-bit Java 8 or Java 17+ (21 recommended)
+- 4 GB+ RAM
 
-**Requirements:** Java 8, Git LFS, 4 GB+ RAM
+## Install
 
-### Linux
+**Linux**
 
 ```bash
-git lfs install
-git clone https://github.com/NTNewHorizons/NTNH-Server.git
-cd NTNH-Server
+mkdir ntnh-server && cd ntnh-server
+curl -fsSL https://raw.githubusercontent.com/NTNewHorizons/NTNH-Server/main/install.sh | bash
 ./start.sh
 ```
 
-That's it. `start.sh` checks Java, accepts the EULA, pulls LFS files, and launches the server.
+**Windows:** put [`install.bat`](https://raw.githubusercontent.com/NTNewHorizons/NTNH-Server/main/install.bat) into an empty folder, run it, then run `start.bat`.
 
-### Windows
+**ZIP (hosting panels):** extract `ntnh-server-<version>.zip` from the [latest release](https://github.com/NTNewHorizons/NTNH-Server/releases/latest). It is the same install and updates the same way.
 
-```batch
-git lfs install
-git clone https://github.com/NTNewHorizons/NTNH-Server.git
-cd NTNH-Server
-./start.bat
+**Docker** (Java 8):
+
+```bash
+curl -O https://raw.githubusercontent.com/NTNewHorizons/NTNH-Server/main/docker-compose.yml
+docker compose up -d
 ```
 
-\> If you can't install Git LFS, `start.bat` automatically falls back to downloading large files via PowerShell and curl (Windows 7+).
+## Update
 
-### Java Arguments
+Stop the server, then run `./update.sh` or `update.bat`. For Docker: `docker compose pull && docker compose up -d --force-recreate`.
 
-JVM options are read from `server-args.txt` (edit this file to change memory allocation or GC settings). To override for a single launch, set the `JVM_OPTS` environment variable:
+Updates go through [Packwiz](https://packwiz.infra.link/), so only changed files are downloaded and mods removed from the pack are deleted. Your world, `server.properties`, `server-args.txt`, player lists and mods you added yourself are not touched. A config you edited is only replaced when that file changes in the pack.
+
+Updating a server installed before this system moves its `mods/` to `mods.old/` once. If you added your own mods, copy them back from there.
+
+## Memory and Java flags
+
+Edit `server-args.txt`, or set `JVM_OPTS` for one launch:
 
 ```bash
 JVM_OPTS="-Xms2G -Xmx4G" ./start.sh
 ```
 
-> If you can't install Git LFS, don't worry - `start.sh` automatically falls back to downloading large files via curl.
+## Beta
 
-### Updating
-
-```bash
-./start.sh --update
-```
-
-Force-syncs all tracked files to the latest upstream version. Your `world/`, `server.properties`, `ops.json`, `whitelist.json`, `logs/`, and other untracked data are never touched.
-
-### Customizing (Forking)
-
-Want to tweak the modpack for your server - add/remove mods, change configs, edit scripts?
-
-1. **Fork** this repo on GitHub
-2. `git clone https://github.com/YOUR_USER/NTNH-Server.git`
-3. Make your changes, commit, push
-4. Run `./start.sh` on your server
-
-When the upstream NTNH-Server releases an update, sync your fork:
+The nightly beta is the same install with another pack URL. The folder remembers it, so later updates stay on beta.
 
 ```bash
-git remote add upstream https://github.com/NTNewHorizons/NTNH-Server.git
-git fetch upstream
-git merge upstream/main
+curl -fsSL https://raw.githubusercontent.com/NTNewHorizons/NTNH-Server/beta/install.sh | PACKWIZ_URL=https://raw.githubusercontent.com/NTNewHorizons/NTNH-Server/beta/pack.toml bash
 ```
 
-Resolve any conflicts (your custom files vs new upstream changes) and push.
-
-> ⚠️ Files under `mods/`, `config/`, `scripts/`, `serverutilities/` are overwritten on each upstream release. If you customize them, expect merge conflicts.
-
-### Docker
-
-```bash
-cd docker
-docker compose up -d
-```
-
----
-
-## How It Works
-
-The server pack is generated from the client repo on each release. A GitHub Action strips client-only mods and publishes the result here.
-
-Files you can edit freely (never overwritten):
-- `server.properties`, `ops.json`, `whitelist.json`, `banned-*.json`
-- `world/`, `logs/`, `crash-reports/`, `backups/`
-
-Files reset on update:
-- `mods/`, `config/`, `scripts/`, `serverutilities/`
-- `README.md`, `knownkeys.txt`, `localconfig.cfg`
-
----
-
-## Support
-
-[Bugs & mod issues](https://github.com/NTNewHorizons/NTNH/issues) · [Server issues](https://github.com/NTNewHorizons/NTNH-Server/issues)
+Docker: set `PACKWIZ_URL` to the same address before `docker compose up -d`.

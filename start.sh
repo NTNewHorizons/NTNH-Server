@@ -1,48 +1,43 @@
 #!/bin/bash
+# NTNH Server launcher. Java 8 or Java 17+ (21 recommended).
+#   ./start.sh            start the server
+#   ./start.sh --update   update the pack
+# Memory and JVM flags: server-args.txt (or the JVM_OPTS variable).
 set -e
+cd "$(dirname "$0")"
 
-# NTNH Server — single entry point
-# First run: git clone <url> && ./start.sh
-# Update:    ./start.sh --update
-# Normal:    ./start.sh
-
-if [ "$1" = "--update" ]; then
-    git fetch origin main
-    git reset --hard origin/main
-    git lfs pull
-    echo "Updated to latest version. Run ./start.sh to start."
-    exit 0
+if [ "${1:-}" = "--update" ]; then
+    exec bash ./install.sh
 fi
 
-# Java 8 (Minecraft 1.7.10 requires exactly Java 8)
-java -version 2>&1 | grep -q "1.8" || {
-    echo "ERROR: Java 8 is required."
-    java -version 2>&1 | head -n1
-    exit 1
-}
+VERSION="$(java -version 2>&1 | sed -n 's/.*version "\([^"]*\)".*/\1/p' | head -n1)"
+MAJOR="${VERSION#1.}"
+MAJOR="${MAJOR%%[!0-9]*}"
 
-# Accept EULA
+# LWJGL3ify is only for Java 17+, so it is added to mods/ here and not by the pack.
+rm -f mods/lwjgl3ify-*.jar
+if [ "${MAJOR:-0}" -eq 8 ]; then
+    ARGS=()
+    JAR="forge-1.7.10-10.13.4.1614-1.7.10-universal.jar"
+elif [ "${MAJOR:-0}" -ge 17 ]; then
+    ARGS=(@java9args.txt)
+    JAR="lwjgl3ify-forgePatches.jar"
+    cp lwjgl3ify/lwjgl3ify-*.jar mods/
+else
+    echo "ERROR: Java 8 or Java 17+ is required, found: ${VERSION:-none}"
+    exit 1
+fi
+
+if [ ! -f "$JAR" ]; then
+    echo "ERROR: $JAR is missing. Run ./start.sh --update"
+    exit 1
+fi
+
 echo "eula=true" > eula.txt
 
-# Pull LFS objects (ensures binaries like server.jar are real files, not LFS pointers)
-git lfs pull 2>/dev/null || true
-
-# Resolve LFS pointers if Git LFS is not available
-if [ -d .git ] && ! git lfs version >/dev/null 2>&1; then
-    echo "Resolving LFS pointers (install git-lfs for faster clones)..."
-    find . -type f -not -path './.git/*' | while read -r pointer; do
-        if head -n1 "$pointer" 2>/dev/null | grep -q "version https://git-lfs.github.com/spec/v1"; then
-            rel="${pointer#./}"
-            echo "  Downloading: $rel"
-            encoded=$(python3 -c "import urllib.parse; print(urllib.parse.quote('$rel'))" 2>/dev/null || echo "$rel")
-            curl -sL -o "$pointer" "https://github.com/NTNewHorizons/NTNH-Server/raw/main/$encoded" || echo "  FAILED: $rel"
-        fi
-    done
+if [ -z "${JVM_OPTS+set}" ] && [ -f server-args.txt ]; then
+    JVM_OPTS="$(tr '\r\n' '  ' < server-args.txt)"
 fi
 
-# JVM options from server-args.txt (can be overridden via JVM_OPTS env var)
-if [ -f server-args.txt ] && [ -z "${JVM_OPTS+set}" ]; then
-    JVM_OPTS=$(tr '\n' ' ' < server-args.txt)
-fi
-
-exec java $JVM_OPTS -jar server.jar nogui
+echo "Starting NTNH Server on Java $VERSION"
+exec java $JVM_OPTS "${ARGS[@]}" -jar "$JAR" nogui

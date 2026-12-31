@@ -1,45 +1,43 @@
 @echo off
-setlocal enabledelayedexpansion
+rem NTNH Server launcher. Java 8 or Java 17+ (21 recommended).
+rem   start.bat            start the server
+rem   start.bat --update   update the pack
+rem Memory and JVM flags: server-args.txt (or the JVM_OPTS variable).
+setlocal
+cd /d "%~dp0"
 
-rem NTNH Server — single entry point (Windows)
-rem First run: git clone <url> && start.bat
-rem Update:    start.bat --update
-rem Normal:    start.bat
+if /i "%~1"=="--update" "%~dp0install.bat"
 
-if "%1"=="--update" (
-    git fetch origin main
-    git reset --hard origin/main
-    echo Updated to latest version. Run start.bat to start.
-    pause
-    exit /b 0
-)
+set "VERSION="
+for /f "tokens=3" %%v in ('java -version 2^>^&1 ^| findstr /c:" version "') do if not defined VERSION set "VERSION=%%~v"
+set "MAJOR=0"
+for /f "tokens=1,2 delims=.-+_" %%a in ("%VERSION%") do if "%%a"=="1" (set "MAJOR=%%b") else set "MAJOR=%%a"
 
-rem Java 8 (Minecraft 1.7.10 requires exactly Java 8)
-java -version 2>&1 | findstr "1.8" >nul
-if errorlevel 1 (
-    echo ERROR: Java 8 is required.
-    java -version 2>&1
+rem LWJGL3ify is only for Java 17+, so it is added to mods here and not by the pack.
+del /q mods\lwjgl3ify-*.jar 2>nul
+if %MAJOR% equ 8 (
+    set "ARGS="
+    set "JAR=forge-1.7.10-10.13.4.1614-1.7.10-universal.jar"
+) else if %MAJOR% geq 17 (
+    set "ARGS=@java9args.txt"
+    set "JAR=lwjgl3ify-forgePatches.jar"
+    copy /y lwjgl3ify\lwjgl3ify-*.jar mods\ >nul
+) else (
+    echo ERROR: Java 8 or Java 17+ is required, found: %VERSION%
     pause
     exit /b 1
 )
 
-rem Accept EULA
-echo eula=true > eula.txt
-
-rem Resolve LFS pointers if Git LFS is not available
-if not exist .git goto :start_server
-git lfs version >nul 2>&1
-if not errorlevel 1 goto :start_server
-
-echo Resolving LFS pointers (install git-lfs for faster clones)...
-powershell -NoProfile -Command ^
-  "Get-ChildItem -Recurse -File | Where-Object { $_.FullName -notmatch '\\.git' } | ForEach-Object { $content = [System.IO.File]::ReadAllText($_.FullName); if ($content.Split([char]10)[0].Trim() -match 'version https://git-lfs.github.com/spec/v1') { $rel = $_.FullName.Substring((Get-Location).Path.Length + 1); Write-Host ('  Downloading: ' + $rel); $enc = [System.Uri]::EscapeDataString($rel); try { Invoke-WebRequest -Uri ('https://github.com/NTNewHorizons/NTNH-Server/raw/main/' + $enc) -OutFile $_.FullName -ErrorAction Stop } catch { Write-Host ('  FAILED: ' + $rel) } } }"
-
-:start_server
-rem JVM options from server-args.txt (can be overridden via JVM_OPTS env var)
-if exist server-args.txt (
-    for /f "usebackq delims=" %%A in ("server-args.txt") do set JVM_OPTS=%%A
+if not exist "%JAR%" (
+    echo ERROR: %JAR% is missing. Run install.bat
+    pause
+    exit /b 1
 )
 
-java %JVM_OPTS% -jar server.jar nogui
+>eula.txt echo eula=true
+
+if not defined JVM_OPTS if exist server-args.txt set /p JVM_OPTS=<server-args.txt
+
+echo Starting NTNH Server on Java %VERSION%
+java %JVM_OPTS% %ARGS% -jar "%JAR%" nogui
 pause
