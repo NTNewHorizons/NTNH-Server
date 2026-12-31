@@ -1,11 +1,11 @@
 # Runtime
-world/
-world_nether/
-world_the_end/
-DIM*/
-logs/
-crash-reports/
-backups/
+/world/
+/world_nether/
+/world_the_end/
+/DIM*/
+/logs/
+/crash-reports/
+/backups/
 *.log
 
 # Server config (per-instance, not in repo)
@@ -25,9 +25,9 @@ help.yml
 permissions.yml
 
 # Player data
-playerdata/
-stats/
-data/
+/playerdata/
+/stats/
+/data/
 
 # Installed-server version marker (written by install.sh / update.sh)
 .ntnh-version
