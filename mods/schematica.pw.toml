@@ -1,0 +1,14 @@
+name = "Schematica-1.13.5-GTNH"
+filename = "Schematica-1.13.5-GTNH.jar"
+side = "client"
+pin = true
+
+[download]
+hash-format = "sha256"
+hash = "9e0a969a430aedfa1cdfb17df213b8ac14869faf88399478b2d73a5f678cca57"
+url = "https://github.com/GTNewHorizons/Schematica/releases/download/1.13.5-GTNH/Schematica-1.13.5-GTNH.jar"
+
+[update.github]
+slug = "GTNewHorizons/Schematica"
+tag = "1.13.5-GTNH"
+regex = "^Schematica\\-.+\\.jar$"
